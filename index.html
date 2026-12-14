@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>UP TGT Hindi 2026 New Pattern Mock Test 2 | JobAlerT</title>
+<title>UP TGT Hindi 2026 Mock Test 2 | JobAlerT</title>
 <style>
   #ja-tgt-app {
     font-family: 'Noto Sans Devanagari', 'Mangal', 'Segoe UI', system-ui, -apple-system, sans-serif;
@@ -539,8 +539,8 @@
   <!-- START SCREEN -->
   <div id="jaStartScreen" class="ja-container">
     <div class="ja-header-banner">
-      <h1>UP TGT हिन्दी 2026 — नवीन पैटर्न महामॉक टेस्ट - 2</h1>
-      <p>आधिकारिक UPESSC 2026 पाठ्यक्रम एवं नवीन परीक्षा पैटर्न पर आधारित अत्यंत कठिन अभ्यास प्रश्न-पत्र</p>
+      <h1>UP TGT हिन्दी 2026 — मॉक टेस्ट - 2</h1>
+      <p>JOBALERT</p>
       <div class="ja-badge-row">
         <span class="ja-badge">कुल प्रश्न: 90 (मिश्रित)</span>
         <span class="ja-badge">पूर्णांक: 270 अंक</span>
@@ -570,9 +570,8 @@
         </div>
       </div>
       <ul style="padding-left:20px; color:#334155; font-size:0.96rem;">
-        <li>सभी 90 प्रश्न (वन-लाइनर, कथन आधारित और सुमेलित) <strong>आधिकारिक 2026 सिलेबस</strong> के प्रत्येक खंड से लिए गए हैं और आपस में <strong>मिश्रित (Mixed)</strong> क्रम में रखे गए हैं।</li>
         <li>प्रत्येक सही उत्तर के लिए <strong>+3 अंक</strong> मिलेंगे तथा प्रत्येक गलत उत्तर पर <strong>-1 अंक</strong> काटा जाएगा। अनुत्तरित प्रश्न पर 0 अंक रहेगा।</li>
-        <li>परिणाम पृष्ठ पर <strong>Expected Percentile</strong>, विषयवार विश्लेषण, विस्तृत व्याख्या तथा <strong>JobAlerT</strong> वॉटरमार्क सहित PDF डाउनलोड/प्रिंट सुविधा उपलब्ध है।</li>
+        <li>परिणाम पृष्ठ पर <strong> Percentile</strong>, विषयवार विश्लेषण, विस्तृत व्याख्या | <strong>JobAlerT</strong></li>
       </ul>
 
       <div class="ja-input-group">
@@ -591,7 +590,7 @@
   <div id="jaTestScreen" class="ja-container ja-hidden">
     <div class="ja-topbar ja-no-print">
       <div>
-        <div class="ja-topbar-title">UP TGT हिन्दी 2026 — नवीन पैटर्न महामॉक टेस्ट - 2</div>
+        <div class="ja-topbar-title">UP TGT हिन्दी 2026 — मॉक टेस्ट - 2</div>
         <div class="ja-topbar-sub">अभ्यर्थी: <span id="jaDisplayName" style="color:#fff; font-weight:700;"></span></div>
       </div>
       <div class="ja-timer-box">
@@ -642,7 +641,7 @@
   <!-- RESULT SCREEN -->
   <div id="jaResultScreen" class="ja-container ja-hidden">
     <div class="ja-header-banner">
-      <h1>UP TGT हिन्दी 2026 — नवीन पैटर्न महामॉक टेस्ट - 2 — परीक्षा परिणाम</h1>
+      <h1>UP TGT हिन्दी 2026 — मॉक टेस्ट - 2 — परीक्षा परिणाम</h1>
       <p>अभ्यर्थी: <strong id="jaResName" style="color:#fff;"></strong> | दिनांक: <span id="jaResDate"></span></p>
     </div>
 
@@ -653,7 +652,7 @@
           <div class="ja-stat-val"><span id="jaResScore">0</span> / 270</div>
         </div>
         <div class="ja-stat-card ja-highlight" style="background:linear-gradient(135deg, #0f766e, #059669);">
-          <div class="ja-stat-lbl">अपेक्षित पर्सेन्टाइल (Expected Percentile)</div>
+          <div class="ja-stat-lbl"> पर्सेन्टाइल (Percentile)</div>
           <div class="ja-stat-val"><span id="jaResPercentile">0.00</span>%</div>
         </div>
         <div class="ja-stat-card">
@@ -901,7 +900,10 @@
     el('jaResWrong').textContent = wrong;
     el('jaResSkip').textContent = skip;
     el('jaResAcc').textContent = accuracy + '%';
-
+    
+    if (el('jaPercText')) el('jaPercText').textContent = percentile;
+if (el('jaPercBar')) el('jaPercBar').style.width = percentile + '%';
+    
     el('jaTestScreen').classList.add('ja-hidden');
     el('jaResultScreen').classList.remove('ja-hidden');
     renderReview('all');
