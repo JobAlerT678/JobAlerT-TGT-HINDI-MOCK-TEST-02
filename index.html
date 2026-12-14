@@ -1,0 +1,1030 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UP TGT Hindi 2026 New Pattern Mock Test 2 | JobAlerT</title>
+<style>
+  #ja-tgt-app {
+    font-family: 'Noto Sans Devanagari', 'Mangal', 'Segoe UI', system-ui, -apple-system, sans-serif;
+    background: #f3f6fb;
+    color: #1e293b;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    line-height: 1.6;
+  }
+  #ja-tgt-app *, #ja-tgt-app *::before, #ja-tgt-app *::after {
+    box-sizing: border-box;
+  }
+  .ja-container {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 16px;
+  }
+  .ja-card {
+    background: #ffffff;
+    border-radius: 14px;
+    box-shadow: 0 4px 20px rgba(15, 23, 42, 0.07);
+    border: 1px solid #e2e8f0;
+    padding: 24px;
+    margin-bottom: 18px;
+  }
+  .ja-header-banner {
+    background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 60%, #1d4ed8 100%);
+    color: #ffffff;
+    border-radius: 14px;
+    padding: 28px 24px;
+    margin-bottom: 20px;
+    text-align: center;
+  }
+  .ja-header-banner h1 {
+    margin: 0 0 8px 0;
+    font-size: 1.65rem;
+    font-weight: 800;
+    letter-spacing: 0.2px;
+  }
+  .ja-header-banner p {
+    margin: 0;
+    color: #dbeafe;
+    font-size: 0.98rem;
+  }
+  .ja-badge-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 14px;
+  }
+  .ja-badge {
+    background: rgba(255, 255, 255, 0.16);
+    border: 1px solid rgba(255, 255, 255, 0.28);
+    color: #ffffff;
+    padding: 5px 12px;
+    border-radius: 999px;
+    font-size: 0.85rem;
+    font-weight: 600;
+  }
+  .ja-info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 14px;
+    margin: 18px 0;
+  }
+  .ja-info-box {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 14px;
+  }
+  .ja-info-box .ja-lbl {
+    font-size: 0.8rem;
+    color: #64748b;
+    font-weight: 600;
+    margin-bottom: 4px;
+  }
+  .ja-info-box .ja-val {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #0f172a;
+  }
+  .ja-input-group {
+    max-width: 460px;
+    margin: 22px auto 12px auto;
+  }
+  .ja-input-group label {
+    display: block;
+    font-weight: 700;
+    margin-bottom: 8px;
+    color: #0f172a;
+    font-size: 1rem;
+  }
+  .ja-input {
+    width: 100%;
+    padding: 12px 14px;
+    font-size: 1rem;
+    border: 2px solid #cbd5e1;
+    border-radius: 10px;
+    outline: none;
+    transition: border-color 0.2s;
+    font-family: inherit;
+  }
+  .ja-input:focus {
+    border-color: #2563eb;
+  }
+  .ja-error-msg {
+    color: #dc2626;
+    font-size: 0.88rem;
+    font-weight: 600;
+    margin-top: 6px;
+    display: none;
+  }
+  .ja-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 11px 20px;
+    border-radius: 10px;
+    font-size: 0.96rem;
+    font-weight: 700;
+    cursor: pointer;
+    border: none;
+    transition: all 0.18s ease;
+    font-family: inherit;
+  }
+  .ja-btn-primary {
+    background: #1d4ed8;
+    color: #ffffff;
+  }
+  .ja-btn-primary:hover { background: #1e40af; }
+  .ja-btn-success {
+    background: #15803d;
+    color: #ffffff;
+  }
+  .ja-btn-success:hover { background: #166534; }
+  .ja-btn-warning {
+    background: #d97706;
+    color: #ffffff;
+  }
+  .ja-btn-warning:hover { background: #b45309; }
+  .ja-btn-danger {
+    background: #dc2626;
+    color: #ffffff;
+  }
+  .ja-btn-danger:hover { background: #b91c1c; }
+  .ja-btn-outline {
+    background: #ffffff;
+    color: #334155;
+    border: 1.5px solid #cbd5e1;
+  }
+  .ja-btn-outline:hover { background: #f1f5f9; }
+  .ja-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+
+  /* Test Topbar */
+  .ja-topbar {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: #0f172a;
+    color: #ffffff;
+    padding: 10px 18px;
+    border-radius: 12px;
+    margin-bottom: 16px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.2);
+  }
+  .ja-topbar-title {
+    font-weight: 700;
+    font-size: 1rem;
+  }
+  .ja-topbar-sub {
+    font-size: 0.82rem;
+    color: #94a3b8;
+  }
+  .ja-timer-box {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .ja-timer {
+    background: #1e293b;
+    border: 1.5px solid #38bdf8;
+    color: #38bdf8;
+    padding: 6px 14px;
+    border-radius: 8px;
+    font-weight: 800;
+    font-size: 1.12rem;
+    font-variant-numeric: tabular-nums;
+  }
+  .ja-timer.ja-danger {
+    border-color: #f87171;
+    color: #fecaca;
+    background: #7f1d1d;
+    animation: jaPulse 1s infinite;
+  }
+  @keyframes jaPulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.65; }
+  }
+
+  /* Test Main Layout */
+  .ja-test-layout {
+    display: grid;
+    grid-template-columns: 1fr 310px;
+    gap: 18px;
+    align-items: start;
+  }
+  @media (max-width: 920px) {
+    .ja-test-layout {
+      grid-template-columns: 1fr;
+    }
+  }
+  .ja-q-meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding-bottom: 12px;
+    border-bottom: 1.5px solid #e2e8f0;
+    margin-bottom: 16px;
+  }
+  .ja-q-num {
+    font-size: 1.08rem;
+    font-weight: 800;
+    color: #1e3a8a;
+  }
+  .ja-q-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .ja-tag {
+    font-size: 0.78rem;
+    font-weight: 700;
+    padding: 3px 10px;
+    border-radius: 999px;
+    background: #eff6ff;
+    color: #1d4ed8;
+    border: 1px solid #bfdbfe;
+  }
+  .ja-tag-mark {
+    background: #f0fdf4;
+    color: #15803d;
+    border-color: #bbf7d0;
+  }
+  .ja-q-text {
+    font-size: 1.07rem;
+    font-weight: 600;
+    color: #0f172a;
+    margin-bottom: 14px;
+  }
+  .ja-stmts-box {
+    background: #f8fafc;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    padding: 14px 16px;
+    margin-bottom: 16px;
+  }
+  .ja-stmt-item {
+    padding: 6px 0;
+    border-bottom: 1px dashed #e2e8f0;
+    font-size: 0.98rem;
+  }
+  .ja-stmt-item:last-child {
+    border-bottom: none;
+  }
+  .ja-match-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 16px;
+    font-size: 0.95rem;
+  }
+  .ja-match-table th {
+    background: #1e3a8a;
+    color: #ffffff;
+    padding: 9px 12px;
+    text-align: left;
+    font-weight: 700;
+  }
+  .ja-match-table td {
+    padding: 9px 12px;
+    border: 1px solid #cbd5e1;
+    background: #ffffff;
+    vertical-align: top;
+  }
+  .ja-match-table tr:nth-child(even) td {
+    background: #f8fafc;
+  }
+  .ja-options {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .ja-opt {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 12px 14px;
+    border: 1.5px solid #cbd5e1;
+    border-radius: 10px;
+    cursor: pointer;
+    background: #ffffff;
+    transition: all 0.15s ease;
+    text-align: left;
+    width: 100%;
+    font-family: inherit;
+    font-size: 0.98rem;
+  }
+  .ja-opt:hover {
+    border-color: #3b82f6;
+    background: #eff6ff;
+  }
+  .ja-opt.ja-selected {
+    border-color: #1d4ed8;
+    background: #dbeafe;
+    font-weight: 700;
+  }
+  .ja-opt-key {
+    min-width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: #e2e8f0;
+    color: #1e293b;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 0.86rem;
+    flex-shrink: 0;
+  }
+  .ja-opt.ja-selected .ja-opt-key {
+    background: #1d4ed8;
+    color: #ffffff;
+  }
+  .ja-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: 20px;
+    padding-top: 16px;
+    border-top: 1.5px solid #e2e8f0;
+  }
+
+  /* Palette */
+  .ja-palette-card {
+    position: sticky;
+    top: 76px;
+  }
+  .ja-legend {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px;
+    font-size: 0.78rem;
+    margin-bottom: 12px;
+  }
+  .ja-leg-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .ja-dot {
+    width: 14px;
+    height: 14px;
+    border-radius: 4px;
+    display: inline-block;
+    flex-shrink: 0;
+  }
+  .ja-palette-grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 6px;
+    max-height: 410px;
+    overflow-y: auto;
+    padding: 4px;
+  }
+  .ja-p-btn {
+    height: 34px;
+    border-radius: 7px;
+    border: 1.5px solid #cbd5e1;
+    background: #f8fafc;
+    color: #334155;
+    font-weight: 700;
+    font-size: 0.84rem;
+    cursor: pointer;
+    font-family: inherit;
+  }
+  .ja-p-btn.ja-cur {
+    outline: 2.5px solid #0f172a;
+    outline-offset: 1px;
+  }
+  .ja-st-notvisited { background: #f1f5f9; color: #475569; border-color: #cbd5e1; }
+  .ja-st-notanswered { background: #fee2e2; color: #b91c1c; border-color: #fca5a5; }
+  .ja-st-answered { background: #dcfce7; color: #15803d; border-color: #86efac; }
+  .ja-st-marked { background: #fef3c7; color: #b45309; border-color: #fcd34d; }
+  .ja-st-ansmarked { background: #e0e7ff; color: #4338ca; border-color: #a5b4fc; }
+
+  /* Result Page */
+  .ja-score-hero {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 14px;
+    margin-bottom: 20px;
+  }
+  .ja-stat-card {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 16px;
+    text-align: center;
+  }
+  .ja-stat-card.ja-highlight {
+    background: linear-gradient(135deg, #1e3a8a, #2563eb);
+    color: #ffffff;
+    border: none;
+  }
+  .ja-stat-card.ja-highlight .ja-stat-lbl { color: #dbeafe; }
+  .ja-stat-lbl { font-size: 0.84rem; font-weight: 600; color: #64748b; }
+  .ja-stat-val { font-size: 1.7rem; font-weight: 800; margin-top: 4px; }
+
+  .ja-perc-box {
+    background: #eff6ff;
+    border: 1.5px solid #93c5fd;
+    border-radius: 12px;
+    padding: 16px 20px;
+    margin-bottom: 20px;
+  }
+  .ja-perc-bar-bg {
+    height: 12px;
+    background: #dbeafe;
+    border-radius: 999px;
+    overflow: hidden;
+    margin: 10px 0;
+  }
+  .ja-perc-bar-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #ef4444 0%, #f59e0b 50%, #16a34a 100%);
+    transition: width 0.5s ease;
+  }
+  .ja-review-item {
+    border: 1.5px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 16px;
+    margin-bottom: 14px;
+    background: #ffffff;
+    page-break-inside: avoid;
+  }
+  .ja-review-item.ja-rev-correct { border-left: 5px solid #16a34a; }
+  .ja-review-item.ja-rev-wrong { border-left: 5px solid #dc2626; }
+  .ja-review-item.ja-rev-skip { border-left: 5px solid #64748b; }
+  .ja-exp-box {
+    background: #f8fafc;
+    border-left: 3px solid #2563eb;
+    padding: 10px 12px;
+    margin-top: 10px;
+    border-radius: 6px;
+    font-size: 0.92rem;
+  }
+
+  /* Modal */
+  .ja-modal-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 23, 42, 0.6);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 100;
+    padding: 16px;
+  }
+  .ja-modal {
+    background: #ffffff;
+    border-radius: 14px;
+    max-width: 440px;
+    width: 100%;
+    padding: 22px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+  }
+  .ja-hidden { display: none !important; }
+
+  /* Print Watermark: JobAlerT at 45 deg, 25% opacity */
+  .ja-print-watermark {
+    display: none;
+  }
+  @media print {
+    .ja-no-print { display: none !important; }
+    #ja-tgt-app { background: #ffffff !important; }
+    .ja-card { box-shadow: none !important; border: 1px solid #cbd5e1 !important; }
+    .ja-print-watermark {
+      display: flex !important;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      align-items: center;
+      justify-content: center;
+      pointer-events: none;
+      z-index: 9999;
+      overflow: hidden;
+    }
+    .ja-print-watermark span {
+      font-size: 96px;
+      font-weight: 900;
+      letter-spacing: 6px;
+      color: #000000;
+      opacity: 0.25;
+      transform: rotate(-45deg);
+      user-select: none;
+      white-space: nowrap;
+    }
+  }
+</style>
+</head>
+<body>
+<div id="ja-tgt-app">
+  <!-- Print PDF Watermark -->
+  <div class="ja-print-watermark" aria-hidden="true"><span>JobAlerT</span></div>
+
+  <!-- START SCREEN -->
+  <div id="jaStartScreen" class="ja-container">
+    <div class="ja-header-banner">
+      <h1>UP TGT हिन्दी 2026 — नवीन पैटर्न महामॉक टेस्ट - 2</h1>
+      <p>आधिकारिक UPESSC 2026 पाठ्यक्रम एवं नवीन परीक्षा पैटर्न पर आधारित अत्यंत कठिन अभ्यास प्रश्न-पत्र</p>
+      <div class="ja-badge-row">
+        <span class="ja-badge">कुल प्रश्न: 90 (मिश्रित)</span>
+        <span class="ja-badge">पूर्णांक: 270 अंक</span>
+        <span class="ja-badge">अंक योजना: +3 / -1 (नकारात्मक अंकन)</span>
+        <span class="ja-badge">समयावधि: 90 मिनट</span>
+      </div>
+    </div>
+
+    <div class="ja-card">
+      <h2 style="margin-top:0; color:#0f172a; font-size:1.22rem;">परीक्षा निर्देश एवं प्रश्न-प्रारूप</h2>
+      <div class="ja-info-grid">
+        <div class="ja-info-box">
+          <div class="ja-lbl">वन-लाइनर (One-Liner)</div>
+          <div class="ja-val">38 प्रश्न</div>
+        </div>
+        <div class="ja-info-box">
+          <div class="ja-lbl">4 कथन आधारित</div>
+          <div class="ja-val">11 प्रश्न</div>
+        </div>
+        <div class="ja-info-box">
+          <div class="ja-lbl">5 कथन आधारित</div>
+          <div class="ja-val">12 प्रश्न</div>
+        </div>
+        <div class="ja-info-box">
+          <div class="ja-lbl">सुमेलित कीजिए (Match)</div>
+          <div class="ja-val">29 प्रश्न</div>
+        </div>
+      </div>
+      <ul style="padding-left:20px; color:#334155; font-size:0.96rem;">
+        <li>सभी 90 प्रश्न (वन-लाइनर, कथन आधारित और सुमेलित) <strong>आधिकारिक 2026 सिलेबस</strong> के प्रत्येक खंड से लिए गए हैं और आपस में <strong>मिश्रित (Mixed)</strong> क्रम में रखे गए हैं।</li>
+        <li>प्रत्येक सही उत्तर के लिए <strong>+3 अंक</strong> मिलेंगे तथा प्रत्येक गलत उत्तर पर <strong>-1 अंक</strong> काटा जाएगा। अनुत्तरित प्रश्न पर 0 अंक रहेगा।</li>
+        <li>परिणाम पृष्ठ पर <strong>Expected Percentile</strong>, विषयवार विश्लेषण, विस्तृत व्याख्या तथा <strong>JobAlerT</strong> वॉटरमार्क सहित PDF डाउनलोड/प्रिंट सुविधा उपलब्ध है।</li>
+      </ul>
+
+      <div class="ja-input-group">
+        <label for="jaCandidateName">अभ्यर्थी का नाम (Candidate Name) <span style="color:#dc2626;">*</span></label>
+        <input id="jaCandidateName" class="ja-input" type="text" placeholder="अपना पूरा नाम लिखें..." autocomplete="name">
+        <div id="jaNameError" class="ja-error-msg">कृपया परीक्षा प्रारंभ करने से पहले अपना नाम दर्ज करें।</div>
+      </div>
+
+      <div style="text-align:center; margin-top:18px;">
+        <button id="jaStartBtn" class="ja-btn ja-btn-primary" style="padding:13px 34px; font-size:1.05rem;">परीक्षा प्रारंभ करें</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- TEST SCREEN -->
+  <div id="jaTestScreen" class="ja-container ja-hidden">
+    <div class="ja-topbar ja-no-print">
+      <div>
+        <div class="ja-topbar-title">UP TGT हिन्दी 2026 — नवीन पैटर्न महामॉक टेस्ट - 2</div>
+        <div class="ja-topbar-sub">अभ्यर्थी: <span id="jaDisplayName" style="color:#fff; font-weight:700;"></span></div>
+      </div>
+      <div class="ja-timer-box">
+        <div id="jaTimerDisplay" class="ja-timer">90:00</div>
+        <button id="jaOpenSubmitModalBtn" class="ja-btn ja-btn-danger">सबमिट करें</button>
+      </div>
+    </div>
+
+    <div class="ja-test-layout">
+      <div class="ja-card">
+        <div class="ja-q-meta">
+          <span id="jaQNumber" class="ja-q-num">प्रश्न 1 / 90</span>
+          <div class="ja-q-tags">
+            <span id="jaQTopic" class="ja-tag"></span>
+            <span id="jaQTypeBadge" class="ja-tag"></span>
+            <span class="ja-tag ja-tag-mark">+3 / -1</span>
+          </div>
+        </div>
+
+        <div id="jaQContent"></div>
+        <div id="jaQOptions" class="ja-options"></div>
+
+        <div class="ja-actions ja-no-print">
+          <div style="display:flex; gap:8px; flex-wrap:wrap;">
+            <button id="jaPrevBtn" class="ja-btn ja-btn-outline">पिछला</button>
+            <button id="jaClearBtn" class="ja-btn ja-btn-outline">उत्तर साफ़ करें</button>
+          </div>
+          <div style="display:flex; gap:8px; flex-wrap:wrap;">
+            <button id="jaMarkNextBtn" class="ja-btn ja-btn-warning">समीक्षा हेतु चिह्नित व अगला</button>
+            <button id="jaSaveNextBtn" class="ja-btn ja-btn-success">सहेजें व अगला</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="ja-card ja-palette-card ja-no-print">
+        <h3 style="margin:0 0 10px 0; font-size:1rem; color:#0f172a;">प्रश्न पैलेट (1 - 90)</h3>
+        <div class="ja-legend">
+          <div class="ja-leg-item"><span class="ja-dot ja-st-answered"></span> उत्तरित (<span id="jaCntAns">0</span>)</div>
+          <div class="ja-leg-item"><span class="ja-dot ja-st-notanswered"></span> अनुत्तरित (<span id="jaCntNotAns">0</span>)</div>
+          <div class="ja-leg-item"><span class="ja-dot ja-st-marked"></span> समीक्षा (<span id="jaCntMark">0</span>)</div>
+          <div class="ja-leg-item"><span class="ja-dot ja-st-notvisited"></span> अपठित (<span id="jaCntNotVis">90</span>)</div>
+        </div>
+        <div id="jaPaletteGrid" class="ja-palette-grid"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- RESULT SCREEN -->
+  <div id="jaResultScreen" class="ja-container ja-hidden">
+    <div class="ja-header-banner">
+      <h1>UP TGT हिन्दी 2026 — नवीन पैटर्न महामॉक टेस्ट - 2 — परीक्षा परिणाम</h1>
+      <p>अभ्यर्थी: <strong id="jaResName" style="color:#fff;"></strong> | दिनांक: <span id="jaResDate"></span></p>
+    </div>
+
+    <div class="ja-card">
+      <div class="ja-score-hero">
+        <div class="ja-stat-card ja-highlight">
+          <div class="ja-stat-lbl">कुल प्राप्तांक (Score)</div>
+          <div class="ja-stat-val"><span id="jaResScore">0</span> / 270</div>
+        </div>
+        <div class="ja-stat-card ja-highlight" style="background:linear-gradient(135deg, #0f766e, #059669);">
+          <div class="ja-stat-lbl">अपेक्षित पर्सेन्टाइल (Expected Percentile)</div>
+          <div class="ja-stat-val"><span id="jaResPercentile">0.00</span>%</div>
+        </div>
+        <div class="ja-stat-card">
+          <div class="ja-stat-lbl">सही / गलत / छोड़े गए</div>
+          <div class="ja-stat-val" style="font-size:1.25rem;">
+            <span style="color:#16a34a;" id="jaResCorrect">0</span> /
+            <span style="color:#dc2626;" id="jaResWrong">0</span> /
+            <span style="color:#64748b;" id="jaResSkip">0</span>
+          </div>
+        </div>
+        <div class="ja-stat-card">
+          <div class="ja-stat-lbl">सटीकता (Accuracy)</div>
+          <div class="ja-stat-val" id="jaResAcc">0.00%</div>
+        </div>
+      </div>
+
+      <div class="ja-perc-box">
+        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
+          <strong style="color:#1e3a8a;">Expected Percentile पैमाना (0 अंक → 0.00% | 177 अंक → 50.00% | 270 अंक → 100.00%)</strong>
+          <strong style="color:#0f172a; font-size:1.05rem;">आपका स्थान: <span id="jaPercText">0.00</span> Percentile</strong>
+        </div>
+        <div class="ja-perc-bar-bg">
+          <div id="jaPercBar" class="ja-perc-bar-fill" style="width:0%;"></div>
+        </div>
+        <div style="display:flex; justify-content:space-between; font-size:0.8rem; color:#475569;">
+          <span>0 अंक (0.00%)</span>
+          <span>177 अंक (50.00%)</span>
+          <span>270 अंक (100.00%)</span>
+        </div>
+      </div>
+
+      <div class="ja-no-print" style="display:flex; flex-wrap:wrap; gap:10px; justify-content:space-between; align-items:center;">
+        <div style="display:flex; flex-wrap:wrap; gap:8px;">
+          <button class="ja-btn ja-btn-primary ja-filter-btn" data-filter="all">सभी प्रश्न (90)</button>
+          <button class="ja-btn ja-btn-outline ja-filter-btn" data-filter="wrong">गलत उत्तर</button>
+          <button class="ja-btn ja-btn-outline ja-filter-btn" data-filter="correct">सही उत्तर</button>
+          <button class="ja-btn ja-btn-outline ja-filter-btn" data-filter="skip">अनुत्तरित</button>
+        </div>
+        <div style="display:flex; flex-wrap:wrap; gap:8px;">
+          <button id="jaPrintBtn" class="ja-btn ja-btn-success">PDF डाउनलोड / प्रिंट करें</button>
+          <button id="jaRetakeBtn" class="ja-btn ja-btn-warning">पुनः परीक्षा दें</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="ja-card">
+      <h2 style="margin-top:0; font-size:1.2rem; color:#0f172a;">विस्तृत प्रश्नोत्तर एवं व्याख्या</h2>
+      <div id="jaReviewList"></div>
+    </div>
+  </div>
+
+  <!-- SUBMIT CONFIRMATION MODAL -->
+  <div id="jaSubmitModal" class="ja-modal-backdrop ja-no-print">
+    <div class="ja-modal">
+      <h3 style="margin:0 0 10px 0; color:#0f172a;">क्या आप परीक्षा सबमिट करना चाहते हैं?</h3>
+      <p id="jaModalSummary" style="color:#475569; font-size:0.95rem; margin-bottom:18px;"></p>
+      <div style="display:flex; justify-content:flex-end; gap:10px;">
+        <button id="jaCancelSubmitBtn" class="ja-btn ja-btn-outline">वापस जाएँ</button>
+        <button id="jaConfirmSubmitBtn" class="ja-btn ja-btn-danger">हाँ, सबमिट करें</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+(function() {
+  const QUESTIONS = [{"type": "match", "topic": "भाषा विज्ञान (बोलियाँ व उपनाम)", "q": "सूची-I (बोली / उपभाषा) को सूची-II (अन्य नाम / क्षेत्र) से सुमेलित कीजिए:", "left_title": "सूची-I (बोली)", "right_title": "सूची-II (अन्य नाम / क्षेत्र)", "pairs": [["(a) हरियाणवी", "1. अंतर्वेदी (मथुरा-आगरा)"], ["(b) जयपुरी", "2. नैनीताल-अल्मोड़ा क्षेत्र (पहाड़ी)"], ["(c) ब्रजभाषा", "3. ढूँढाड़ी"], ["(d) कुमाऊँनी", "4. बांगरू / जाटू"]], "options": ["a-4, b-3, c-1, d-2", "a-3, b-2, c-4, d-1", "a-4, b-2, c-1, d-3", "a-3, b-1, c-4, d-2"], "ans": 0, "exp": "हरियाणवी (बांगरू), जयपुरी (ढूँढाड़ी), ब्रजभाषा (अंतर्वेदी), कुमाऊँनी (नैनीताल-अल्मोड़ा)।"}, {"type": "match", "topic": "संस्कृत साहित्य (कालिदास व अन्य)", "q": "सूची-I (संस्कृत कृति) को सूची-II (अंक / सर्ग संख्या) से सुमेलित कीजिए:", "left_title": "सूची-I (कृति)", "right_title": "सूची-II (अंक / सर्ग)", "pairs": [["(a) कुमारसंभवम्", "1. 7 अंक"], ["(b) शिशुपालवधम्", "2. 5 अंक"], ["(c) उत्तररामचरितम्", "3. 20 सर्ग"], ["(d) मालविकाग्निमित्रम्", "4. 17 सर्ग"]], "options": ["a-3, b-4, c-1, d-2", "a-2, b-4, c-1, d-3", "a-1, b-4, c-3, d-2", "a-4, b-3, c-1, d-2"], "ans": 3, "exp": "कुमारसंभवम् (17 सर्ग), शिशुपालवधम् (20 सर्ग), उत्तररामचरितम् (7 अंक), मालविकाग्निमित्रम् (5 अंक)।"}, {"type": "oneliner", "topic": "आधुनिक काल (छायावाद)", "q": "जयशंकर प्रसाद की किस काव्य-रचना को 'छायावाद की प्रथम प्रयोगशाला' भी कहा जाता है, जिसका प्रकाशन 1918 ई. में हुआ था?", "options": ["झरना", "प्रेम पथिक", "महाराणा का महत्व", "कानन कुसुम"], "ans": 0, "exp": "1918 ई. में प्रकाशित 'झरना' को आचार्य शुक्ल व अन्य आलोचकों ने छायावाद की प्रथम काव्य-कृति / प्रयोगशाला माना है।"}, {"type": "stmt5", "topic": "संस्कृत साहित्य एवं व्याकरण", "q": "संस्कृत साहित्य एवं व्याकरण से संबंधित निम्नलिखित 5 कथनों पर विचार कीजिए:", "stmts": ["1. 'तथैव' (तथा + एव) में वृद्धि संधि ('वृद्धिरेचि') है।", "2. 'यथाशक्ति' और 'प्रत्यक्षम्' दोनों में अव्ययीभाव समास है।", "3. 'बालकः' शब्द का सप्तमी बहुवचन रूप 'बालकेषु' होता है।", "4. 'अभिज्ञानशाकुंतलम्' के चतुर्थ अंक के चार श्लोक अत्यंत प्रसिद्ध हैं।", "5. 'गच्छामि' गम् धातु के लट् लकार उत्तम पुरुष बहुवचन का रूप है।"], "options": ["केवल 2, 4 और 5 सही हैं", "1, 2, 3, 4 और 5 सभी सही हैं", "केवल 1, 3 और 5 सही हैं", "केवल 1, 2, 3 और 4 सही हैं"], "ans": 3, "exp": "कथन 1, 2, 3 और 4 सही हैं। कथन 5 गलत है क्योंकि 'गच्छामि' उत्तम पुरुष 'एकवचन' का रूप है (बहुवचन में 'गच्छामः' होता है)।"}, {"type": "oneliner", "topic": "हिन्दी गद्य (निबन्ध)", "q": "बालकृष्ण भट्ट के किस निबंध में 'सदाचार' और 'आँख-कान-नाक' जैसे साधारण विषयों के बजाय 'साहित्य जनसमूह के हृदय का विकास है' जैसी युगप्रवर्तक आलोचनात्मक दृष्टि व्यक्त हुई है?", "options": ["साहित्य जनसमूह के हृदय का विकास है", "आत्मनिर्भरता", "चंद्रोदय", "मेला ठेला"], "ans": 0, "exp": "बालकृष्ण भट्ट ने 'साहित्य जनसमूह के हृदय का विकास है' निबंध में साहित्य को समाज की जीवंत अभिव्यक्ति के रूप में परिभाषित किया।"}, {"type": "match", "topic": "संस्कृत व्याकरण (कारक व अनुवाद)", "q": "सूची-I (संस्कृत वाक्य) को सूची-II (कारक विभक्ति कारण) से सुमेलित कीजिए:", "left_title": "सूची-I (वाक्य)", "right_title": "सूची-II (नियम)", "pairs": [["(a) सः पादेन खञ्जः अस्ति", "1. येनाङ्गविकारः (तृतीया)"], ["(b) क्रुध्यति पिता पुत्राय", "2. क्रुधद्रुहेर्ष्यासूयार्थानां... (चतुर्थी)"], ["(c) वृक्षात् पत्रं पतति", "3. इत्थंभूतलक्षणे (तृतीया)"], ["(d) जटाभिः तापसः", "4. ध्रुवमपायेऽपादानम् (पंचमी)"]], "options": ["a-2, b-3, c-1, d-4", "a-4, b-2, c-3, d-1", "a-1, b-2, c-4, d-3", "a-1, b-4, c-2, d-3"], "ans": 2, "exp": "पादेन खञ्जः (येनाङ्गविकारः तृतीया), पुत्राय क्रुध्यति (क्रुध् योगे चतुर्थी), वृक्षात् पतति (अपादान पंचमी), जटाभिः तापसः (इत्थंभूतलक्षणे तृतीया)।"}, {"type": "stmt4", "topic": "रीतिकाल", "q": "रीतिकालीन साहित्य और उसके आचार्यों के विषय में निम्नलिखित कथनों पर विचार कीजिए:", "stmts": ["1. मिश्रबंधुओं ने रीतिकाल को 'अलंकृत काल' नाम दिया है।", "2. डॉ. रमाशंकर शुक्ल 'रसाल' ने रीतिकाल को 'कलाकाल' कहा है।", "3. 'रसिकप्रिया' केशवदास की अलंकार-निरूपण की पुस्तक है।", "4. घनानंद की रचनाओं में 'सुजानसागर', 'विरहलीला' और 'कोकसार' प्रमुख हैं।"], "options": ["केवल 2 और 4 सही हैं", "केवल 1, 2 और 4 सही हैं", "1, 2, 3 और 4 सभी सही हैं", "केवल 1 और 3 सही हैं"], "ans": 1, "exp": "कथन 1, 2 और 4 सही हैं। कथन 3 गलत है क्योंकि केशवदास की 'रसिकप्रिया' (1591 ई.) 'रस-निरूपण' (मुख्यतः शृंगार रस व नायिका भेद) का ग्रंथ है, अलंकार-निरूपण का उनका ग्रंथ 'कविप्रिया' है।"}, {"type": "stmt5", "topic": "हिन्दी गद्य की लघु विधाएँ", "q": "हिंदी गद्य की लघु विधाओं से संबंधित निम्नलिखित 5 कथनों पर विचार कीजिए:", "stmts": ["1. 'मेरा परिवार' (1972 ई.) में महादेवी वर्मा ने अपने पालतू पशु-पक्षियों (गिल्लू, नीलकंठ, सोना, गौरा आदि) के रेखाचित्र संकलित किए हैं।", "2. 'रसीदी टिकट' अमृता प्रीतम की प्रसिद्ध आत्मकथा है।", "3. 'अरे यायावर रहेगा याद' अज्ञेय का स्वदेश-यात्रा पर आधारित यात्रा-वृत्तांत है।", "4. 'प्रेमचंद : घर में' जीवनी की लेखिका उनकी पत्नी शिवरानी देवी हैं।", "5. 'भोलाराम का जीव' शरद जोशी का प्रसिद्ध व्यंग्य है।"], "options": ["केवल 1, 3 और 5 सही हैं", "केवल 2, 4 और 5 सही हैं", "केवल 1, 2, 3 और 4 सही हैं", "केवल 1 और 2 सही हैं"], "ans": 2, "exp": "कथन 1, 2, 3 और 4 सही हैं। कथन 5 गलत है क्योंकि 'भोलाराम का जीव' हरिशंकर परसाई की व्यंग्य रचना है, शरद जोशी की नहीं।"}, {"type": "oneliner", "topic": "संस्कृत साहित्य (कालिदास)", "q": "कालिदास के खंडकाव्य 'मेघदूतम्' में यक्ष ने रामगिरि पर्वत से किस नगर के लिए मेघ को दूत बनाकर भेजा था और यह पूरा काव्य किस एक छंद में रचित है?", "options": ["हस्तिनापुर; मालिनी छंद", "अलकापुरी; मंदाक्रांता छंद", "विदिशा; शिखरिणी छंद", "उज्जयिनी; शार्दूलविक्रीडित छंद"], "ans": 1, "exp": "'मेघदूतम्' (पूर्वमेघ व उत्तरमेघ) में शापित यक्ष रामगिरि पर्वत से 'अलकापुरी' अपनी प्रिया के पास मेघ को दूत बनाकर भेजता है और पूरा ग्रंथ 'मंदाक्रांता' छंद में निबद्ध है।"}, {"type": "oneliner", "topic": "हिन्दी व्याकरण (सन्धि)", "q": "'निः + रोग = नीरोग' और 'निः + रस = नीरस' में विसर्ग संधि के किस नियम के कारण 'इ' का दीर्घीकरण होकर 'ई' हो जाता है?", "options": ["विसर्ग के पूर्व ह्रस्व इ/उ हो और आगे 'र' आए तो विसर्ग का लोप व पूर्व स्वर दीर्घ हो जाता है", "यह दीर्घ स्वर संधि का उदाहरण है", "विसर्ग का 'र्' होकर 'र' से जुड़ जाता है", "विसर्ग का 'ष्' होकर लोप होता है"], "ans": 0, "exp": "नियम (रो रि + ढ्रलोपे पूर्वस्य दीर्घोऽणः): यदि विसर्ग से पहले ह्रस्व स्वर (अ, इ, उ) हो और आगे 'र्' आए, तो विसर्ग लुप्त हो जाता है और पूर्व स्वर दीर्घ हो जाता है (निः + रोग = नीरोग)।"}, {"type": "oneliner", "topic": "संस्कृत साहित्य (माघ/श्रीहर्ष)", "q": "'उपमा कालिदासस्य, भारवेरर्थगौरवम्। दण्डिनः पदलालित्यम्, माघे सन्ति त्रयो गुणाः।' — इस प्रसिद्ध सूक्ति के अनुसार महाकवि माघ में कौन-से तीनों गुण विद्यमान माने गए हैं?", "options": ["ओज, माधुर्य और प्रसाद", "उपमा, अर्थगौरव और पदलालित्य", "रस, ध्वनि और वक्रोक्ति", "श्लेष, यमक और अनुप्रास"], "ans": 1, "exp": "प्रसिद्ध संस्कृत सूक्ति के अनुसार कालिदास की उपमा, भारवि का अर्थगौरव और दण्डी का पदलालित्य—ये तीनों गुण माघ के 'शिशुपालवधम्' में एक साथ मिलते हैं।"}, {"type": "match", "topic": "हिन्दी गद्य (कहानी)", "q": "सूची-I (कहानी) को सूची-II (कहानीकार) से सुमेलित कीजिए:", "left_title": "सूची-I (कहानी)", "right_title": "सूची-II (कहानीकार)", "pairs": [["(a) पुरस्कार", "1. जयशंकर प्रसाद"], ["(b) पाजेब", "2. मन्नू भंडारी"], ["(c) गैंग्रीन (रोज़)", "3. जैनेंद्र कुमार"], ["(d) यही सच है", "4. अज्ञेय"]], "options": ["a-1, b-3, c-4, d-2", "a-4, b-1, c-2, d-3", "a-3, b-1, c-4, d-2", "a-4, b-2, c-3, d-1"], "ans": 0, "exp": "पुरस्कार (प्रसाद), पाजेब (जैनेंद्र), गैंग्रीन/रोज़ (अज्ञेय), यही सच है (मन्नू भंडारी)।"}, {"type": "oneliner", "topic": "काव्यशास्त्र (रस)", "q": "रस के अवयवों में 'सात्विक अनुभाव' की संख्या कितनी मानी गई है तथा इनमें से कौन-सा सात्विक अनुभाव नहीं है?", "options": ["8; वैवर्ण्य", "8; आलस्य (आलस्य संचारी भाव है, सात्विक अनुभाव नहीं)", "8; स्तंभ", "8; प्रलय"], "ans": 1, "exp": "सात्विक अनुभाव 8 होते हैं—स्तंभ, स्वेद, रोमांच, स्वरभंग, वेपथु (कंप), वैवर्ण्य, अश्रु और प्रलय। 'आलस्य' 33 संचारी भावों में से एक है।"}, {"type": "oneliner", "topic": "भक्तिकाल (सूफी काव्य)", "q": "सूफी प्रेमाख्यानक काव्य 'पद्मावत' में 'राघवचेतन' किसका प्रतीक है तथा 'हीरमन तोता' किसका प्रतीक माना गया है?", "options": ["राघवचेतन: अहंकार का; हीरामन तोता: जीव का", "राघवचेतन: मन का; हीरामन तोता: माया का", "राघवचेतन: शैतान का; हीरामन तोता: गुरु का", "राघवचेतन: बुद्धि का; हीरामन तोता: परमात्मा का"], "ans": 2, "exp": "पद्मावत की अन्योक्ति योजना में चित्तौड़ (शरीर), रत्नसेन (मन), सिंहलद्वीप (हृदय), पद्मावती (परमात्मा/सात्विक बुद्धि), नागमती (सांसारिक माया), हीरामन तोता (गुरु) तथा राघवचेतन (शैतान) का प्रतीक है।"}, {"type": "oneliner", "topic": "आदिकाल", "q": "आचार्य रामचंद्र शुक्ल ने अपने 'हिंदी साहित्य का इतिहास' में आदिकाल के किस अपभ्रंश-रचनाकार को 'पुराने हिंदी का प्रथम महाकवि' न मानकर 'प्रकृत के अंतिम और हिंदी के प्रारंभिक संधि-काल का कवि' तथा 'पुष्पदंत' की किस उपाधि का उल्लेख किया है?", "options": ["अभिनव जयदेव (विद्यापति)", "कलिकाल सर्वज्ञ (हेमचंद्र)", "अभिमानमेरु (पुष्पदंत)", "कविकुलतिलक (स्वयंभू)"], "ans": 2, "exp": "पुष्पदंत ने स्वयं को 'अभिमानमेरु', 'काव्यरत्नाकर' और 'कव्वपिसल्ल' कहा है; 'तिसट्ठिमहापुरिसगुणालंकार' (महापुराण) उनकी प्रमुख अपभ्रंश कृति है।"}, {"type": "oneliner", "topic": "रीतिकाल", "q": "रीतिकाल के किस आचार्य ने अपने ग्रंथ 'रसरहस्य' (1670 ई.) में मम्मट के 'काव्यप्रकाश' का छायानुवाद करते हुए हिंदी में सर्वप्रथम ध्वनि-सिद्धांत का व्यवस्थित विवेचन प्रस्तुत किया?", "options": ["सोमनाथ", "कुलपति मिश्र", "चिंतामणि", "देव"], "ans": 1, "exp": "कुलपति मिश्र ने 1670 ई. में 'रसरहस्य' की रचना मम्मट के 'काव्यप्रकाश' के आधार पर की थी।"}, {"type": "oneliner", "topic": "संस्कृत व्याकरण (धातु रूप)", "q": "'भू' धातु का लिट् लकार (परोक्ष भूत) प्रथम पुरुष एकवचन तथा 'दा' (देना) धातु का लोट् लकार प्रथम पुरुष एकवचन रूप क्रमशः क्या होगा?", "options": ["भविष्यति — दास्यति", "भवेत् — दद्यात्", "अभवत् — ददाति", "बभूव — ददातु"], "ans": 3, "exp": "'भू' का लिट् लकार प्र.पु. एकवचन 'बभूव' होता है और 'दा' का लोट् लकार प्र.पु. एकवचन 'ददातु' होता है।"}, {"type": "stmt5", "topic": "आदिकाल एवं भक्तिकाल", "q": "आदिकाल और भक्तिकाल के संबंध में निम्नलिखित 5 कथनों का सूक्ष्म परीक्षण कीजिए:", "stmts": ["1. 'दोहाकोश' के रचयिता सरहपा को राहुल सांकृत्यायन ने 769 ई. (8वीं शती) का मानते हुए हिंदी का प्रथम कवि घोषित किया।", "2. अमीर खुसरो को 'खड़ीबोली हिंदी का प्रथम कवि' माना जाता है और उनकी मुकरियाँ व पहेलियाँ अत्यंत प्रसिद्ध हैं।", "3. 'बीजक' में कबीर के शिष्य धर्मदास ने उनकी वाणियों का संकलन किया है।", "4. मीराबाई के पद राजस्थानी-मिश्रित ब्रजभाषा में हैं और उनमें माधुर्य-भाव की प्रधानता है।", "5. 'मृगावती' की रचना मंझन ने और 'मधुमालती' की रचना कुतुबन ने की थी।"], "options": ["केवल 1, 3 और 5 सही हैं", "केवल 2, 4 और 5 सही हैं", "केवल 1 और 2 सही हैं", "केवल 1, 2, 3 और 4 सही हैं"], "ans": 3, "exp": "कथन 1, 2, 3 और 4 सही हैं। कथन 5 गलत है क्योंकि 'मृगावती' कुतुबन की और 'मधुमालती' मंझन की रचना है।"}, {"type": "stmt5", "topic": "भाषा विज्ञान व देवनागरी", "q": "भाषा विज्ञान और देवनागरी लिपि से संबंधित निम्नलिखित 5 कथनों पर विचार कीजिए:", "stmts": ["1. हिंदी में कुल 5 उपभाषाएँ और 17 (या 18) बोलियाँ मानी जाती हैं।", "2. 'तत्सम', 'तद्भव', 'देशज' और 'विदेशज' उत्पत्ति/स्रोत के आधार पर शब्द के चार प्रमुख भेद हैं।", "3. 'रचना/बनावट' के आधार पर शब्द के तीन भेद—रूढ़, यौगिक और योगरूढ़—होते हैं।", "4. 'अनुस्वार' नासिक्य ध्वनि है, जबकि 'अनुनासिक' (चंद्रबिंदु) मुख और नाक दोनों से उच्चरित स्वर की विशेषता है।", "5. देवनागरी लिपि की वर्णमाला का क्रम अवैज्ञानिक है क्योंकि इसमें स्वर और व्यंजन एक साथ मिले हुए हैं।"], "options": ["केवल 1 और 3 सही हैं", "केवल 1, 2, 3 और 4 सही हैं", "केवल 2, 4 और 5 सही हैं", "केवल 1, 3 और 5 सही हैं"], "ans": 1, "exp": "कथन 1, 2, 3 और 4 सही हैं। कथन 5 गलत है क्योंकि देवनागरी लिपि अत्यंत वैज्ञानिक है—इसमें स्वर अलग और व्यंजन उच्चारण-स्थान (कंठ्य से ओष्ठ्य) के वैज्ञानिक क्रम में व्यवस्थित हैं।"}, {"type": "oneliner", "topic": "देवनागरी लिपि", "q": "देवनागरी लिपि के मानकीकरण की दिशा में केंद्रीय हिंदी निदेशालय (शिक्षा मंत्रालय, भारत सरकार) द्वारा 'देवनागरी लिपि तथा हिंदी वर्तनी का मानकीकरण' सर्वप्रथम किस वर्ष प्रकाशित किया गया?", "options": ["1967 ई. (प्रारंभिक प्रयास 1966-67, संशोधित 1983)", "1995 ई.", "1953 ई.", "1947 ई."], "ans": 0, "exp": "केंद्रीय हिंदी निदेशालय ने 1966-67 ई. में 'देवनागरी लिपि तथा हिंदी वर्तनी का मानकीकरण' जारी किया (जिसे 1983 ई. में संशोधित रूप में पुनः प्रकाशित किया गया)।"}, {"type": "stmt4", "topic": "हिन्दी व्याकरण", "q": "हिंदी व्याकरण के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:", "stmts": ["1. 'अधजल गगरी छलकत जाय' एक लोकोक्ति है, मुहावरा नहीं।", "2. 'तथा + एव = तथैव' में वृद्धि स्वर संधि है।", "3. 'प्रतिकूल' और 'आजन्म' दोनों अव्ययीभाव समास के उदाहरण हैं।", "4. 'सोना', 'चाँदी' और 'ताँबा' तीनों धातुवाचक संज्ञाएँ हिंदी में स्त्रीलिंग हैं।"], "options": ["केवल 2 और 3 सही हैं", "केवल 1 और 4 सही हैं", "1, 2, 3 और 4 सभी सही हैं", "केवल 1, 2 और 3 सही हैं"], "ans": 3, "exp": "कथन 1, 2 और 3 सही हैं। कथन 4 गलत है क्योंकि 'सोना' और 'ताँबा' पुल्लिंग हैं, केवल 'चाँदी' स्त्रीलिंग है।"}, {"type": "match", "topic": "भाषा विज्ञान (आगत शब्द)", "q": "सूची-I (आगत शब्द) को सूची-II (स्रोत भाषा) से सुमेलित कीजिए:", "left_title": "सूची-I (शब्द)", "right_title": "सूची-II (स्रोत भाषा)", "pairs": [["(a) अलमारी, तंबाकू, बाल्टी", "1. तुर्की"], ["(b) तोप, बेगम, बारूद", "2. फ्रांसीसी"], ["(c) किताब, वकील, अदालत", "3. पुर्तगाली"], ["(d) कारतूस, कूपन, अंग्रेज", "4. अरबी"]], "options": ["a-3, b-1, c-4, d-2", "a-1, b-3, c-2, d-4", "a-1, b-2, c-3, d-4", "a-4, b-1, c-3, d-2"], "ans": 0, "exp": "अलमारी-बाल्टी (पुर्तगाली), तोप-बेगम (तुर्की), किताब-वकील (अरबी), कारतूस-कूपन (फ्रांसीसी)।"}, {"type": "stmt4", "topic": "भाषा विज्ञान व देवनागरी", "q": "भाषा विज्ञान और देवनागरी लिपि से संबंधित निम्नलिखित कथनों का परीक्षण कीजिए:", "stmts": ["1. 'खड़ीबोली' का एक अन्य नाम 'हिंदुस्तानी' या 'सरहिंदी' भी मिलता है।", "2. 'छत्तीसगढ़ी' को 'खलटाही' या 'लरिया' नाम से भी जाना जाता है।", "3. 'देवनागरी' नामकरण के विषय में एक मत यह भी है कि गुजरात के 'नागर ब्राह्मणों' में प्रचलित होने से इसका नाम नागरी पड़ा।", "4. देवनागरी लिपि में 'शिरोरेखा' का कोई वैज्ञानिक या सौंदर्यपरक महत्व नहीं होता।"], "options": ["केवल 3 सही है", "केवल 1 और 4 सही हैं", "केवल 2 और 3 सही हैं", "केवल 1, 2 और 3 सही हैं"], "ans": 3, "exp": "कथन 1, 2 और 3 सही हैं। कथन 4 गलत है क्योंकि शिरोरेखा देवनागरी लिपि की विशिष्ट पहचान है जो शब्दों को अलग-अलग इकाई के रूप में बांधती है।"}, {"type": "oneliner", "topic": "लघु विधाएँ (जीवनी/आत्मकथा)", "q": "राहुल सांकृत्यायन की आत्मकथा 'मेरी जीवन यात्रा' कुल कितने खंडों में प्रकाशित हुई थी?", "options": ["आठ खंडों में", "तीन खंडों में", "दो खंडों में", "पाँच खंडों में (मरणोपरांत 6ठा खंड संकलित, मुख्यतः 5/6 खंड)"], "ans": 3, "exp": "राहुल सांकृत्यायन की आत्मकथा 'मेरी जीवन यात्रा' के मुख्य रूप से 5 भाग प्रकाशित हुए थे (बाद में छठा भाग भी आया; विकल्पों में 5 खंड मानक उत्तर है)।"}, {"type": "match", "topic": "भक्तिकाल (सूफी काव्य)", "q": "सूची-I (सूफी कृति) को सूची-II (नायक-नायिका) से सुमेलित कीजिए:", "left_title": "सूची-I (सूफी काव्य)", "right_title": "सूची-II (नायक-नायिका)", "pairs": [["(a) चंदायन", "1. सुजान और चित्रावली"], ["(b) पद्मावत", "2. मनोहर और मधुमालती"], ["(c) मधुमालती", "3. लोरिक और चंदा"], ["(d) चित्रावली", "4. रत्नसेन और पद्मावती"]], "options": ["a-4, b-2, c-1, d-3", "a-3, b-2, c-4, d-1", "a-3, b-4, c-2, d-1", "a-1, b-2, c-4, d-3"], "ans": 2, "exp": "चंदायन (लोरिक-चंदा), पद्मावत (रत्नसेन-पद्मावती), मधुमालती (मनोहर-मधुमालती), चित्रावली (सुजान-चित्रावली)।"}, {"type": "match", "topic": "आदिकाल (प्रमुख पंक्तियाँ)", "q": "सूची-I (आदिकालीन पंक्ति) को सूची-II (रचनाकार) से सुमेलित कीजिए:", "left_title": "सूची-I (पंक्ति)", "right_title": "सूची-II (रचनाकार)", "pairs": [["(a) काआ तरुवर पंच बिड़ाल", "1. विद्यापति"], ["(b) भल्ला हुआ जु मारिया बहिणि महारा कंतु", "2. गोरखनाथ"], ["(c) नौ लख पातरि आगे नाचै", "3. हेमचंद्र"], ["(d) देसिल बअना सब जन मिट्ठा", "4. लुइपा"]], "options": ["a-1, b-3, c-4, d-2", "a-3, b-2, c-4, d-1", "a-4, b-3, c-2, d-1", "a-4, b-2, c-1, d-3"], "ans": 2, "exp": "काआ तरुवर (लुइपा), भल्ला हुआ जु मारिया (हेमचंद्र के प्राकृत व्याकरण में उद्धृत), नौ लख पातरि (गोरखनाथ), देसिल बअना (विद्यापति)।"}, {"type": "oneliner", "topic": "संस्कृत साहित्य (भवभूति)", "q": "महाकवि भवभूति के नाटक 'उत्तररामचरितम्' के किस अंक को 'गर्भांक' (नाटक के भीतर नाटक) तथा किस अंक को 'छायांक' कहा जाता है?", "options": ["सप्तम अंक: गर्भांक; तृतीय अंक: छायांक", "चतुर्थ अंक: गर्भांक; प्रथम अंक: छायांक", "द्वितीय अंक: गर्भांक; षष्ठ अंक: छायांक", "प्रथम अंक: गर्भांक; पंचम अंक: छायांक"], "ans": 0, "exp": "उत्तररामचरितम् के तृतीय अंक में सीता अदृश्य (छाया रूप) रहती हैं, अतः इसे 'छायांक' कहते हैं; सप्तम अंक में लव-कुश द्वारा नाटक मंचन होने से इसे 'गर्भांक' कहते हैं।"}, {"type": "oneliner", "topic": "भक्तिकाल (कृष्ण काव्य)", "q": "सूरदास के 'भ्रमरगीत' प्रसंग पर आधारित परवर्ती रचना 'भँवरगीत' के रचयिता कौन हैं, जिसमें गोपियों की तार्किकता एवं दार्शनिकता अत्यंत प्रखर रूप में प्रकट हुई है?", "options": ["परमानंददास", "चतुर्भुजदास", "नंददास", "कुंभनदास"], "ans": 2, "exp": "अष्टछाप के कवि 'नंददास' ने 'भँवरगीत' की रचना की, जिसमें उनकी गोपियाँ उद्धव से दार्शनिक एवं तर्कपूर्ण संवाद करती हैं।"}, {"type": "match", "topic": "आधुनिक काल (भारतेन्दु व द्विवेदी)", "q": "सूची-I (रचना) को सूची-II (रचनाकार) से सुमेलित कीजिए:", "left_title": "सूची-I (रचना)", "right_title": "सूची-II (रचनाकार)", "pairs": [["(a) प्रेम मालिका", "1. जगन्नाथदास 'रत्नाकर'"], ["(b) मन की लहर", "2. भारतेन्दु हरिश्चंद्र"], ["(c) मिलन", "3. रामनरेश त्रिपाठी"], ["(d) गंगावतरण", "4. प्रतापनारायण मिश्र"]], "options": ["a-2, b-1, c-4, d-3", "a-2, b-4, c-3, d-1", "a-3, b-1, c-2, d-4", "a-1, b-4, c-2, d-3"], "ans": 1, "exp": "प्रेम मालिका (भारतेन्दु), मन की लहर (प्रतापनारायण मिश्र), मिलन (रामनरेश त्रिपाठी), गंगावतरण (रत्नाकर)।"}, {"type": "match", "topic": "हिन्दी गद्य (निबंध व आलोचना)", "q": "सूची-I (आलोचना / निबंध ग्रंथ) को सूची-II (लेखक) से सुमेलित कीजिए:", "left_title": "सूची-I (ग्रंथ)", "right_title": "सूची-II (लेखक)", "pairs": [["(a) रस मीमांसा", "1. गजानन माधव मुक्तिबोध"], ["(b) कबीर (आलोचना)", "2. डॉ. नगेन्द्र"], ["(c) नए साहित्य का सौंदर्यशास्त्र", "3. आचार्य हजारीप्रसाद द्विवेदी"], ["(d) रस सिद्धांत", "4. आचार्य रामचंद्र शुक्ल"]], "options": ["a-2, b-4, c-1, d-3", "a-2, b-3, c-4, d-1", "a-4, b-3, c-1, d-2", "a-4, b-1, c-2, d-3"], "ans": 2, "exp": "रस मीमांसा (शुक्ल), कबीर (हजारीप्रसाद द्विवेदी), नए साहित्य का सौंदर्यशास्त्र (मुक्तिबोध), रस सिद्धांत (डॉ. नगेन्द्र)।"}, {"type": "stmt5", "topic": "हिन्दी गद्य (उपन्यास व कहानी)", "q": "हिंदी उपन्यास और कहानी के विकास से संबंधित निम्नलिखित 5 कथनों का परीक्षण कीजिए:", "stmts": ["1. किशोरीलाल गोस्वामी की 'इंदुमती' (1900 ई.) को आचार्य रामचंद्र शुक्ल ने हिंदी की प्रथम मौलिक कहानी माना है।", "2. बंगमहिला (राजेंद्रबाला घोष) की 'दुलाईवाली' (1907 ई.) सरस्वती पत्रिका में प्रकाशित हुई थी।", "3. 'सेवासदन' (1918 ई.) प्रेमचंद का पहला प्रौढ़ हिंदी उपन्यास है, जो वेश्या-समस्या और अनमेल विवाह पर आधारित है।", "4. 'परती परिकथा' फणीश्वरनाथ रेणु का दूसरा प्रमुख आंचलिक उपन्यास है।", "5. 'गुनाहों का देवता' उपन्यास के लेखक इलाचंद्र जोशी हैं।"], "options": ["केवल 2, 3 और 5 सही हैं", "केवल 1, 4 और 5 सही हैं", "1, 2, 3, 4 और 5 सभी सही हैं", "केवल 1, 2, 3 और 4 सही हैं"], "ans": 3, "exp": "कथन 1, 2, 3 और 4 सही हैं। कथन 5 गलत है क्योंकि 'गुनाहों का देवता' (1949 ई.) के लेखक 'धर्मवीर भारती' हैं।"}, {"type": "match", "topic": "हिन्दी व्याकरण (तत्सम-तद्भव)", "q": "सूची-I (तत्सम शब्द) को सूची-II (तद्भव रूप) से सुमेलित कीजिए:", "left_title": "सूची-I (तत्सम)", "right_title": "सूची-II (तद्भव)", "pairs": [["(a) इक्षु", "1. केला"], ["(b) उलूखल", "2. ओखली"], ["(c) कदली", "3. ईख"], ["(d) घटिका", "4. घड़ी"]], "options": ["a-4, b-2, c-3, d-1", "a-2, b-1, c-3, d-4", "a-1, b-3, c-4, d-2", "a-3, b-2, c-1, d-4"], "ans": 3, "exp": "इक्षु (ईख), उलूखल (ओखली), कदली (केला), घटिका (घड़ी)।"}, {"type": "oneliner", "topic": "हिन्दी गद्य (नाटक)", "q": "जयशंकर प्रसाद के किस नाटक में 'मगध, कोसल और कौशांबी' तीन राज्यों की राजनीतिक उथल-पुथल और गौतम बुद्ध के करुणा-संदेश का चित्रण है?", "options": ["विशाख", "राज्यश्री", "अजातशत्रु (1922 ई.)", "जनमेजय का नागयज्ञ"], "ans": 2, "exp": "'अजातशत्रु' (1922 ई.) प्रसादजी का ऐतिहासिक नाटक है जिसमें मगध (बिंबिसार-अजातशत्रु), कोसल (प्रसेनजित) और कौशांबी (उदयन) के संघर्षों के बीच बुद्ध की करुणा का विजय-गान है।"}, {"type": "match", "topic": "आधुनिक काल (छायावाद व प्रगतिवाद)", "q": "सूची-I (प्रसिद्ध काव्य-पंक्ति) को सूची-II (कवि) से सुमेलित कीजिए:", "left_title": "सूची-I (पंक्ति)", "right_title": "सूची-II (कवि)", "pairs": [["(a) बीती विभावरी जाग री", "1. सुमित्रानंदन पंत"], ["(b) छोड़ द्रुमों की मृदु छाया, तोड़ प्रकृति से भी माया", "2. जयशंकर प्रसाद"], ["(c) मैं नीर भरी दुख की बदली", "3. सूर्यकांत त्रिपाठी 'निराला'"], ["(d) बांधो न नाव इस ठाँव बंधु", "4. महादेवी वर्मा"]], "options": ["a-2, b-1, c-4, d-3", "a-4, b-2, c-3, d-1", "a-2, b-3, c-1, d-4", "a-1, b-4, c-3, d-2"], "ans": 0, "exp": "बीती विभावरी (प्रसाद), छोड़ द्रुमों की मृदु छाया (पंत), मैं नीर भरी (महादेवी), बांधो न नाव (निराला)।"}, {"type": "oneliner", "topic": "हिन्दी व्याकरण (वाक्य शुद्धि/वर्तनी)", "q": "निम्नलिखित में से किस विकल्प में सभी शब्द वर्तनी की दृष्टि से पूर्णतः शुद्ध हैं?", "options": ["अंतर्धान, अक्षौहणी, अभयारण्य, उपरिउक्त", "अंतर्ध्यान, अक्षौहिनी, अभ्यारण्य, उपरोक्त", "अंतर्ध्यान, अक्षौहिणी, अभ्यारण्य, उपर्युक्त", "अंतर्धान, अक्षौहिणी, अभयारण्य, उपर्युक्त"], "ans": 3, "exp": "मानक हिंदी वर्तनी के अनुसार शुद्ध रूप हैं: 'अंतर्धान' (न कि अंतर्ध्यान), 'अक्षौहिणी', 'अभयारण्य' (न कि अभ्यारण्य) और 'उपर्युक्त' (न कि उपरोक्त)।"}, {"type": "oneliner", "topic": "आधुनिक काल (द्विवेदी युग)", "q": "महावीरप्रसाद द्विवेदी ने अपने किस प्रसिद्ध निबंध/आलेख में हिंदी काव्य में उपेक्षित नारी पात्रों (उर्मिला, यशोधरा आदि) की ओर कवियों का ध्यान आकृष्ट किया था?", "options": ["कवि और कविता", "संपत्तिशास्त्र", "रसज्ञ रंजन", "कवियों की उर्मिला-विषयक उदासीनता"], "ans": 3, "exp": "1908 ई. में 'सरस्वती' में प्रकाशित अपने निबंध 'कवियों की उर्मिला-विषयक उदासीनता' (भुजंगभूषण भट्टाचार्य छद्मनाम से) में द्विवेदीजी ने उर्मिला की उपेक्षा पर प्रश्न उठाया, जिससे प्रेरित होकर मैथिलीशरण गुप्त ने 'साकेत' लिखा।"}, {"type": "stmt4", "topic": "संस्कृत व्याकरण", "q": "संस्कृत व्याकरण से संबंधित निम्नलिखित कथनों का परीक्षण कीजिए:", "stmts": ["1. 'महेश्वर सूत्र' की संख्या 14 है और इनसे 42 (या 43) प्रत्याहार बनाए जाते हैं।", "2. 'अच्' प्रत्याहार में सभी स्वर और 'हल्' प्रत्याहार में सभी व्यंजन आते हैं।", "3. 'लता' शब्द का द्वितीया बहुवचन रूप 'लताः' होता है।", "4. 'पठेत्' रूप लृट् लकार मध्यम पुरुष बहुवचन का है।"], "options": ["केवल 1 और 2 सही हैं", "केवल 2 और 3 सही हैं", "केवल 1 और 4 सही हैं", "केवल 1, 2 और 3 सही हैं"], "ans": 3, "exp": "कथन 1, 2 और 3 सही हैं। कथन 4 गलत है क्योंकि 'पठेत्' विधिलिङ् लकार प्रथम पुरुष एकवचन का रूप है।"}, {"type": "stmt4", "topic": "पत्र-पत्रिकाएँ व संस्थान", "q": "हिंदी पत्रकारिता और साहित्यिक संस्थाओं से संबंधित निम्नलिखित कथनों पर विचार कीजिए:", "stmts": ["1. 'बंगदूत' (1829 ई.) का प्रकाशन राजा राममोहन राय ने कलकत्ता से चार भाषाओं (बंगला, हिंदी, उर्दू, अंग्रेजी) में किया था।", "2. 'माधुरी' और 'सुधा' जैसी प्रसिद्ध पत्रिकाएँ लखनऊ से प्रकाशित होती थीं।", "3. 'हंस' पत्रिका का संपादन प्रेमचंद ने 1930 ई. में काशी से प्रारंभ किया।", "4. 'धर्मयुग' साप्ताहिक पत्रिका के संपादक महावीरप्रसाद द्विवेदी थे।"], "options": ["केवल 2 और 3 सही हैं", "केवल 1, 2 और 3 सही हैं", "केवल 3 और 4 सही हैं", "केवल 1 और 4 सही हैं"], "ans": 1, "exp": "कथन 1, 2 और 3 सही हैं। कथन 4 गलत है क्योंकि 'धर्मयुग' के प्रसिद्ध संपादक डॉ. धर्मवीर भारती थे (बंबई से प्रकाशित)।"}, {"type": "oneliner", "topic": "भक्तिकाल (सन्त काव्य)", "q": "निर्गुण संत कवियों में से किसने 'कायाबेली' और 'हरड़ेवाणी' के अतिरिक्त अपनी रचनाओं को 'अंगवधू' के रूप में संकलित करवाया था (या किसकी वाणी का संकलन 'अंगवधू' है)?", "options": ["सुंदरदास (संकलन: सुंदर ग्रंथावली)", "संत पीपा", "संत धन्ना", "दादूदयाल (संकलनकर्ता: रज्जब)"], "ans": 3, "exp": "दादूदयाल के शिष्य 'रज्जब' ने दादू की वाणियों का संकलन 'अंगवधू' नाम से किया, जबकि संतदास और जगन्नाथदास ने 'हरड़ेवाणी' नाम से किया था।"}, {"type": "oneliner", "topic": "काव्यशास्त्र (शब्द शक्ति)", "q": "जब किसी शब्द के मुख्यार्थ में कोई बाधा न हो और वह अपना सीधा, सांकेतिक या कोषगत अर्थ प्रकट करे, तो वहाँ कौन-सी शब्द-शक्ति होती है?", "options": ["आर्थी व्यंजना", "अभिधा शब्द-शक्ति", "शाब्दी व्यंजना", "लक्षणा शब्द-शक्ति"], "ans": 1, "exp": "साक्षात् संकेतिक अर्थ (वाच्यार्थ/मुख्यार्थ) का बोध कराने वाली शब्द-शक्ति को 'अभिधा' कहते हैं।"}, {"type": "oneliner", "topic": "संस्कृत अनुवाद", "q": "'बालक साँप से डरता है' और 'सीता गीता से चतुर है' — दोनों वाक्यों का शुद्ध संस्कृत अनुवाद क्या होगा?", "options": ["बालकः सर्पम् बिभेति। सीता गीतायै चतुरा अस्ति।", "बालकः सर्पेण बिभेति। सीता गीताम् चतुरा अस्ति।", "बालकः सर्पात् बिभेति। सीता गीतायाः चतुरा अस्ति।", "बालकः सर्पस्य बिभेति। सीता गीतायाम् चतुरा अस्ति।"], "ans": 2, "exp": "'भीत्रार्थानां भयहेतुः' से भय के हेतु ('सर्पात्') में पंचमी और तुलना में जिससे तुलना की जाए ('गीतायाः') में पंचमी विभक्ति लगती है।"}, {"type": "match", "topic": "हिन्दी व्याकरण (विलोम व पर्यायवाची)", "q": "सूची-I (शब्द) को सूची-II (सटीक विलोम) से सुमेलित कीजिए:", "left_title": "सूची-I (शब्द)", "right_title": "सूची-II (विलोम)", "pairs": [["(a) अर्वाचीन", "1. कृतघ्न"], ["(b) उन्मत्त", "2. अनुन्मत्त / शांत"], ["(c) कृतज्ञ", "3. स्थावर"], ["(d) जंगम", "4. प्राचीन"]], "options": ["a-4, b-1, c-2, d-3", "a-2, b-1, c-3, d-4", "a-3, b-1, c-4, d-2", "a-4, b-2, c-1, d-3"], "ans": 3, "exp": "अर्वाचीन-प्राचीन, उन्मत्त-अनुन्मत्त, कृतज्ञ-कृतघ्न, जंगम-स्थावर।"}, {"type": "match", "topic": "संस्कृत व्याकरण (सन्धि व समास)", "q": "सूची-I (संस्कृत पद) को सूची-II (समास भेद) से सुमेलित कीजिए:", "left_title": "सूची-I (समस्त पद)", "right_title": "सूची-II (समास)", "pairs": [["(a) उपगङ्गम्", "1. इतरेतर द्वंद्व समास"], ["(b) घनश्यामः", "2. अव्ययीभाव समास"], ["(c) रामलक्ष्मणौ", "3. बहुव्रीहि समास"], ["(d) पीताम्बरः (हरिः)", "4. कर्मधारय समास"]], "options": ["a-4, b-1, c-2, d-3", "a-3, b-4, c-2, d-1", "a-2, b-4, c-1, d-3", "a-3, b-2, c-1, d-4"], "ans": 2, "exp": "उपगङ्गम् (अव्ययीभाव), घनश्यामः (कर्मधारय), रामलक्ष्मणौ (इतरेतर द्वंद्व), पीताम्बरः (बहुव्रीहि)।"}, {"type": "match", "topic": "संस्कृत व्याकरण (शब्द रूप)", "q": "सूची-I (संस्कृत शब्द रूप) को सूची-II (मूल शब्द व विभक्ति) से सुमेलित कीजिए:", "left_title": "सूची-I (शब्द रूप)", "right_title": "सूची-II (विभक्ति व वचन)", "pairs": [["(a) हरेः", "1. युष्मद् — सप्तमी बहुवचन"], ["(b) वध्वाः", "2. वधू — पंचमी / षष्ठी एकवचन"], ["(c) मम", "3. अस्मद् — षष्ठी एकवचन"], ["(d) युष्मासु", "4. हरि — पंचमी / षष्ठी एकवचन"]], "options": ["a-1, b-4, c-3, d-2", "a-1, b-3, c-2, d-4", "a-3, b-2, c-1, d-4", "a-4, b-2, c-3, d-1"], "ans": 3, "exp": "हरेः (हरि पंचमी/षष्ठी एक.), वध्वाः (वधू पंचमी/षष्ठी एक.), मम (अस्मद् षष्ठी एक.), युष्मासु (युष्मद् सप्तमी बहु.)।"}, {"type": "match", "topic": "लघु विधाएँ (संस्मरण/रेखाचित्र)", "q": "सूची-I (रेखाचित्र / संस्मरण) को सूची-II (लेखक) से सुमेलित कीजिए:", "left_title": "सूची-I (कृति)", "right_title": "सूची-II (लेखक)", "pairs": [["(a) लाल तारा", "1. भारतेन्दु हरिश्चंद्र"], ["(b) रेखाएँ बोल उठीं", "2. रामवृक्ष बेनीपुरी (संस्मरण)"], ["(c) कुछ आपबीती कुछ जगबीती", "3. देवेंद्र सत्यार्थी"], ["(d) जंजीरें और दीवारें", "4. रामवृक्ष बेनीपुरी"]], "options": ["a-2, b-1, c-4, d-3", "a-3, b-2, c-4, d-1", "a-4, b-3, c-1, d-2", "a-4, b-2, c-1, d-3"], "ans": 2, "exp": "लाल तारा (बेनीपुरी), रेखाएँ बोल उठीं (देवेंद्र सत्यार्थी), कुछ आपबीती कुछ जगबीती (भारतेन्दु), जंजीरें और दीवारें (बेनीपुरी)।"}, {"type": "oneliner", "topic": "आधुनिक काल (भारतेन्दु युग)", "q": "भारतेन्दु मंडल के किस कवि ने 'विजयिनी विजय वैजयंती' कविता की रचना भारतीय सेना की मिस्र-विजय (1882 ई.) के उपलक्ष्य में की थी?", "options": ["भारतेन्दु हरिश्चंद्र", "प्रतापनारायण मिश्र", "बदरीनारायण चौधरी 'प्रेमघन'", "ठाकुर जगमोहन सिंह"], "ans": 0, "exp": "'विजयिनी विजय वैजयंती' (1882 ई.) भारतेन्दु हरिश्चंद्र की प्रसिद्ध देशभक्ति-परक कविता है, जो भारतीय सैनिकों की मिस्र विजय पर लिखी गई थी।"}, {"type": "stmt4", "topic": "भक्तिकाल", "q": "भक्तिकालीन काव्य-धाराओं के विषय में निम्नलिखित कथनों का परीक्षण कीजिए:", "stmts": ["1. कबीर के काव्य में 'उलटबाँसियाँ' नाथपंथियों और सिद्धों की संधा-भाषा के प्रभाव से आई हैं।", "2. जायसी ने 'आखिरी कलाम' में बाबर की प्रशंसा की है और कयामत का वर्णन किया है।", "3. 'रामचरितमानस' का सबसे बड़ा कांड 'अयोध्याकांड' और सबसे छोटा कांड 'किष्किंधाकांड' है।", "4. सूरदास का 'सूरसागर' कड़वकबद्ध (चौपाई-दोहा) शैली में लिखा गया महाकाव्य है।"], "options": ["केवल 1, 2 और 3 सही हैं", "केवल 1 और 2 सही हैं", "केवल 3 और 4 सही हैं", "केवल 2 और 4 सही हैं"], "ans": 1, "exp": "कथन 1 और 2 सही हैं। कथन 3 गलत है क्योंकि रामचरितमानस का सबसे बड़ा कांड 'बालकांड' है (सबसे छोटा किष्किंधाकांड सही है)। कथन 4 गलत है क्योंकि 'सूरसागर' गीति-पद शैली (गेय मुक्तक) में रचित है, कड़वकबद्ध नहीं।"}, {"type": "stmt5", "topic": "काव्यशास्त्र", "q": "काव्यशास्त्र से संबंधित निम्नलिखित 5 कथनों का परीक्षण कीजिए:", "stmts": ["1. काव्य के मुख्य दो भेद—श्रव्य काव्य और दृश्य काव्य—माने जाते हैं।", "2. भरतमुनि के रस-सूत्र ('विभावानुभावव्यभिचारिसंयोगाद्रसनिष्पत्तिः') में 'स्थायी भाव' का स्पष्ट शब्दशः उल्लेख नहीं है।", "3. 'अनुप्रास' अलंकार के पाँच भेद—छेकानुप्रास, वृत्यानुप्रास, लाटानुप्रास, श्रुत्यानुप्रास और अंत्यानुप्रास—माने गए हैं।", "4. 'प्रत्येक चरण में 31 वर्ण, 16 व 15 पर यति और अंत में गुरु' — यह कवित्त (मनहरण) छंद का लक्षण है।", "5. आचार्य मम्मट ने काव्य के तीन गुण—माधुर्य, ओज और प्रसाद—माने हैं।"], "options": ["केवल 1, 4 और 5 सही हैं", "केवल 1, 2 और 3 सही हैं", "1, 2, 3, 4 और 5 सभी सही हैं", "केवल 2, 3, 4 और 5 सही हैं"], "ans": 2, "exp": "यहाँ दिए गए पाँचों कथन (1, 2, 3, 4 और 5) काव्यशास्त्र के अनुसार पूर्णतः सत्य हैं।"}, {"type": "oneliner", "topic": "संस्कृत व्याकरण (समास)", "q": "'पंचगवम्' और 'नदीभिः' के बजाय 'सप्तगंगम्' (सप्तानां गङ्गानां समाहारः) में संख्या पूर्व होने पर भी किस सूत्र से अव्ययीभाव समास होता है?", "options": ["अव्ययं विभक्ति...", "तत्पुरुषः", "द्विगुः", "नदीभिश्च"], "ans": 3, "exp": "'नदीभिश्च' पाणिनीय सूत्र के अनुसार संख्यावाची शब्द का नदीवाची शब्द के साथ समाहार अर्थ में 'अव्ययीभाव' समास होता है (जैसे: पञ्चगङ्गम्, द्वि-यमुनम्, सप्तगङ्गम्)।"}, {"type": "oneliner", "topic": "भक्तिकाल (राम काव्य)", "q": "गोस्वामी तुलसीदास कृत 'रामचरितमानस' के किस कांड में 'कागभुशुंडि-गरुड़ संवाद' के माध्यम से कलियुग वर्णन और भक्ति-ज्ञान की श्रेष्ठता का विशद प्रतिपादन हुआ है?", "options": ["किष्किंधाकांड", "उत्तरकांड", "अरण्यकांड", "लंकाकांड"], "ans": 1, "exp": "रामचरितमानस के सातवें और अंतिम कांड 'उत्तरकांड' में कागभुशुंडि और गरुड़ के संवाद में कलियुग के स्वरूप तथा ज्ञान की अपेक्षा भक्ति की सुगमता का वर्णन है।"}, {"type": "match", "topic": "काव्यशास्त्र (अलंकार)", "q": "सूची-I (अलंकार) को सूची-II (लक्षण) से सुमेलित कीजिए:", "left_title": "सूची-I (अलंकार)", "right_title": "सूची-II (लक्षण)", "pairs": [["(a) अपह्नुति", "1. उपमान की अपेक्षा उपमेय का उत्कर्ष वर्णन"], ["(b) प्रतीप", "2. सत्य (उपमेय) का निषेध कर उपमान की स्थापना"], ["(c) असंगति", "3. कारण कहीं और कार्य कहीं अन्यत्र होना"], ["(d) व्यतिरेक", "4. उपमेय को उपमान से श्रेष्ठ बताकर उपमान का अनादर"]], "options": ["a-2, b-4, c-3, d-1", "a-1, b-2, c-3, d-4", "a-2, b-3, c-4, d-1", "a-2, b-1, c-3, d-4"], "ans": 0, "exp": "अपह्नुति (निषेध कर आरोप), प्रतीप (उल्टा/उपमान से उपमेय श्रेष्ठ), असंगति (कारण-कार्य भिन्न स्थान), व्यतिरेक (उपमेय का गुणोत्कर्ष)।"}, {"type": "match", "topic": "हिन्दी व्याकरण (सन्धि)", "q": "सूची-I (शब्द) को सूची-II (संधि भेद) से सुमेलित कीजिए:", "left_title": "सूची-I (शब्द)", "right_title": "सूची-II (संधि)", "pairs": [["(a) देव्यागमन (देवी + आगमन)", "1. विसर्ग संधि"], ["(b) महेश्वर (महा + ईश्वर)", "2. गुण स्वर संधि"], ["(c) वाङ्मय (वाक् + मय)", "3. व्यंजन संधि"], ["(d) तपोबल (तपः + बल)", "4. यण् स्वर संधि"]], "options": ["a-4, b-2, c-3, d-1", "a-2, b-1, c-4, d-3", "a-2, b-1, c-3, d-4", "a-1, b-3, c-2, d-4"], "ans": 0, "exp": "देव्यागमन (यण्), महेश्वर (गुण), वाङ्मय (व्यंजन), तपोबल (विसर्ग संधि)।"}, {"type": "oneliner", "topic": "काव्यशास्त्र (अलंकार)", "q": "'ज्यों-ज्यों बूड़ै स्याम रंग, त्यों-त्यों उज्जलु होय।' — बिहारी के इस दोहे में काला रंग डूबने पर उज्ज्वल होने के वर्णन से किस अलंकार की सृष्टि हुई है?", "options": ["विरोधाभास", "व्याजनिंदा", "विभावना", "असंगति"], "ans": 0, "exp": "जहाँ वास्तविक विरोध न होते हुए भी विरोध का आभास हो (श्याम रंग में डूबने पर उज्ज्वल होना), वहाँ 'विरोधाभास' अलंकार होता है।"}, {"type": "oneliner", "topic": "हिन्दी गद्य (उपन्यास)", "q": "अमृतलाल नागर के किस उपन्यास में लखनऊ के 'चौक' मोहल्ले के माध्यम से भारतीय स्वाधीनता संग्राम और सामाजिक परिवर्तन का सजीव चित्रण हुआ है?", "options": ["सुहाग के नूपुर", "बूंद और समुद्र (1956 ई.)", "नाच्यो बहुत गोपाल", "अमृत और विष"], "ans": 1, "exp": "'बूंद और समुद्र' (1956 ई.) में अमृतलाल नागर ने लखनऊ के चौक मोहल्ले के माध्यम से व्यक्ति (बूंद) और समाज (समुद्र) के संबंधों का व्यापक चित्रण किया है।"}, {"type": "match", "topic": "भक्तिकाल (राम-कृष्ण काव्य)", "q": "सूची-I (भक्त कवि) को सूची-II (संबंधित संप्रदाय / धारा) से सुमेलित कीजिए:", "left_title": "सूची-I (कवि)", "right_title": "सूची-II (संप्रदाय / धारा)", "pairs": [["(a) स्वामी हरिदास", "1. गौड़ीय संप्रदाय"], ["(b) श्रीभट्ट", "2. सखी संप्रदाय (टट्टी संप्रदाय)"], ["(c) गदाधर भट्ट", "3. रामानंदी रामभक्ति धारा"], ["(d) नाभादास", "4. निम्बार्क संप्रदाय"]], "options": ["a-4, b-3, c-2, d-1", "a-2, b-3, c-1, d-4", "a-2, b-4, c-1, d-3", "a-4, b-1, c-2, d-3"], "ans": 2, "exp": "स्वामी हरिदास (सखी संप्रदाय), श्रीभट्ट (निम्बार्क संप्रदाय), गदाधर भट्ट (गौड़ीय संप्रदाय), नाभादास (रामानंदी धारा)।"}, {"type": "oneliner", "topic": "आधुनिक काल (नयी कविता/साठोत्तरी)", "q": "'आत्मजयी' (1965 ई.) प्रबंध काव्य में कठोपनिषद् के किस पात्र के माध्यम से आधुनिक मानव के मृत्यु-बोध और जीवन-सत्य का दार्शनिक अन्वेषण किया गया है?", "options": ["अश्वत्थामा (धर्मवीर भारती)", "नचिकेता (कुँवर नारायण)", "राम (नरेश मेहता)", "कर्ण (दिनकर)"], "ans": 1, "exp": "कुँवर नारायण कृत 'आत्मजयी' (1965 ई.) कठोपनिषद् के नचिकेता प्रसंग पर आधारित एक प्रसिद्ध आधुनिक प्रबंध-काव्य है।"}, {"type": "oneliner", "topic": "लघु विधाएँ (संस्मरण/रेखाचित्र)", "q": "पद्मसिंह शर्मा द्वारा रचित 'पद्मपराग' (1929 ई.) को हिंदी की किस गद्य-विधा के प्रवर्तन का श्रेय दिया जाता है?", "options": ["संस्मरण एवं रेखाचित्र विधा", "डायरी विधा", "रिपोर्ताज विधा", "साक्षात्कार विधा"], "ans": 0, "exp": "पद्मसिंह शर्मा कृत 'पद्मपराग' (1929 ई.) और 'प्रबंधमंजरी' को हिंदी में संस्मरण और रेखाचित्र विधा की आरंभिक आधारशिला माना जाता है।"}, {"type": "oneliner", "topic": "रीतिकाल", "q": "'यह प्रेम को पंथ कराल महा, तरवारि की धार पै धावनो है।' — रीतिमुक्त धारा के किस कवि की यह प्रसिद्ध उक्ति है?", "options": ["बोधा", "घनानंद", "आलम", "ठाकुर"], "ans": 0, "exp": "यह प्रसिद्ध सवैया पंक्ति रीतिमुक्त कवि 'बोधा' की है ('अति सूधो सनेह को मारग है' घनानंद की है और 'सीस उतारि भुईं धरै' आलम/कबीर परंपरा से भिन्न बोधा की यह तलवार की धार वाली पंक्ति अत्यंत प्रसिद्ध है)।"}, {"type": "stmt5", "topic": "आधुनिक काल (प्रगतिवाद/प्रयोगवाद/नयी कविता)", "q": "प्रगतिवाद और प्रयोगवाद से संबंधित निम्नलिखित 5 कथनों पर विचार कीजिए:", "stmts": ["1. प्रगतिशील लेखक संघ (PWA) का प्रथम अधिवेशन 1936 ई. में लखनऊ में हुआ, जिसकी अध्यक्षता प्रेमचंद ने की।", "2. त्रिलोचन शास्त्री को उनके 'ताप के ताए हुए दिन' पर साहित्य अकादमी पुरस्कार मिला और वे हिंदी में 'सॉनेट' छंद के सिद्धहस्त कवि हैं।", "3. 'अकाल में सारस' केदारनाथ सिंह का चर्चित काव्य-संग्रह है।", "4. 'कनुप्रिया' (1959 ई.) धर्मवीर भारती का राधा-कृष्ण के माध्यम से आधुनिक जीवन की विडंबना को व्यक्त करने वाला काव्य है।", "5. 'काठ की घंटियाँ' और 'कुआनो नदी' गिरिजाकुमार माथुर के काव्य-संग्रह हैं।"], "options": ["केवल 1, 3 और 5 सही हैं", "केवल 1 और 3 सही हैं", "केवल 2, 4 और 5 सही हैं", "केवल 1, 2, 3 और 4 सही हैं"], "ans": 3, "exp": "कथन 1, 2, 3 और 4 सही हैं। कथन 5 गलत है क्योंकि 'काठ की घंटियाँ' और 'कुआनो नदी' 'सर्वेश्वरदयाल सक्सेना' के काव्य-संग्रह हैं।"}, {"type": "match", "topic": "आदिकाल (रचना व रचनाकार)", "q": "सूची-I (आदिकालीन कृति) को सूची-II (रचनाकार) से सुमेलित कीजिए:", "left_title": "सूची-I (कृति)", "right_title": "सूची-II (रचनाकार)", "pairs": [["(a) महापुराण (तिसट्ठिमहापुरिसगुणालंकार)", "1. विजयसेन सूरि"], ["(b) उपदेश रसायन रास", "2. पुष्पदंत"], ["(c) स्थूलिभद्र रास", "3. जिनधर्म सूरि"], ["(d) रेवंतगिरि रास", "4. जिनदत्त सूरि"]], "options": ["a-2, b-4, c-3, d-1", "a-3, b-1, c-4, d-2", "a-1, b-2, c-3, d-4", "a-1, b-4, c-3, d-2"], "ans": 0, "exp": "महापुराण (पुष्पदंत), उपदेश रसायन रास (जिनदत्त सूरि), स्थूलिभद्र रास (जिनधर्म सूरि), रेवंतगिरि रास (विजयसेन सूरि)।"}, {"type": "stmt4", "topic": "आदिकाल", "q": "आदिकालीन हिंदी साहित्य के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:", "stmts": ["1. 'भरतेश्वर बाहुबली रास' को डॉ. गणपतिचंद्र गुप्त ने हिंदी साहित्य का प्रथम रास ग्रंथ और शालिभद्र सूरि को हिंदी का प्रथम कवि माना है।", "2. 'नेमिनाथ रास' के रचयिता सुमतिगणि हैं।", "3. सिद्धों की संख्या 84 और नाथों की संख्या 9 मानी जाती है।", "4. 'पृथ्वीराज रासो' को आचार्य शुक्ल ने पूर्णतः प्रामाणिक ऐतिहासिक ग्रंथ स्वीकार किया है।"], "options": ["केवल 1, 2 और 3 सही हैं", "केवल 1 और 4 सही हैं", "1, 2, 3 और 4 सभी सही हैं", "केवल 2 और 3 सही हैं"], "ans": 0, "exp": "कथन 1, 2 और 3 सही हैं। कथन 4 गलत है क्योंकि आचार्य रामचंद्र शुक्ल ने 'पृथ्वीराज रासो' को सर्वथा 'अप्रामाणिक' (जाली ग्रंथ) माना है।"}, {"type": "oneliner", "topic": "हिन्दी व्याकरण (समास)", "q": "'दत्तचित्त' और 'मनमाना' शब्दों में क्रमशः कौन-सा समास है?", "options": ["द्वंद्व और अव्ययीभाव", "द्विगु और कर्मधारय", "बहुव्रीहि और करण तत्पुरुष", "अपादान तत्पुरुष और द्वंद्व"], "ans": 2, "exp": "'दत्तचित्त' (दिया है चित्त जिसने किसी कार्य में = वह व्यक्ति -> बहुव्रीहि) तथा 'मनमाना' (मन से माना हुआ -> करण तत्पुरुष)।"}, {"type": "oneliner", "topic": "लघु विधाएँ (यात्रा-साहित्य)", "q": "'सैलानी की डायरी' (1962 ई.) किस प्रसिद्ध लेखक का यात्रा-वृत्तांत है?", "options": ["कमलेश्वर", "रामधारी सिंह 'दिनकर'", "राजेंद्र अवस्थी", "अजित कुमार"], "ans": 2, "exp": "'सैलानी की डायरी' (1962 ई.) राजेंद्र अवस्थी का प्रसिद्ध यात्रा-वृत्तांत है।"}, {"type": "match", "topic": "काव्यशास्त्र (रस निष्पत्ति के व्याख्याकार)", "q": "सूची-I (रस-निष्पत्ति सिद्धांत) को सूची-II (व्याख्याकार आचार्य) से सुमेलित कीजिए:", "left_title": "सूची-I (सिद्धांत)", "right_title": "सूची-II (आचार्य)", "pairs": [["(a) उत्पत्तिवाद / आरोपवाद", "1. भट्टलोल्लट"], ["(b) अनुमितिवाद", "2. अभिनवगुप्त"], ["(c) भुक्तिवाद / भोगवाद", "3. आचार्य शंकुक"], ["(d) अभिव्यक्तिवाद", "4. भट्टनायक"]], "options": ["a-1, b-3, c-2, d-4", "a-2, b-3, c-1, d-4", "a-1, b-3, c-4, d-2", "a-4, b-1, c-2, d-3"], "ans": 2, "exp": "उत्पत्तिवाद (भट्टलोल्लट), अनुमितिवाद (शंकुक), भुक्तिवाद (भट्टनायक), अभिव्यक्तिवाद (अभिनवगुप्त)।"}, {"type": "match", "topic": "हिन्दी गद्य (उपन्यास)", "q": "सूची-I (उपन्यास) को सूची-II (उपन्यासकार) से सुमेलित कीजिए:", "left_title": "सूची-I (उपन्यास)", "right_title": "सूची-II (उपन्यासकार)", "pairs": [["(a) गबन", "1. यशपाल"], ["(b) सुनीता", "2. प्रेमचंद"], ["(c) दिव्या", "3. हजारीप्रसाद द्विवेदी"], ["(d) पुनर्नवा", "4. जैनेंद्र कुमार"]], "options": ["a-1, b-2, c-3, d-4", "a-3, b-2, c-4, d-1", "a-2, b-4, c-1, d-3", "a-2, b-1, c-4, d-3"], "ans": 2, "exp": "गबन (प्रेमचंद), सुनीता (जैनेंद्र), दिव्या (यशपाल), पुनर्नवा (हजारीप्रसाद द्विवेदी)।"}, {"type": "match", "topic": "हिन्दी व्याकरण (लोकोक्तियाँ)", "q": "सूची-I (लोकोक्ति) को सूची-II (सटीक अर्थ) से सुमेलित कीजिए:", "left_title": "सूची-I (लोकोक्ति)", "right_title": "सूची-II (अर्थ)", "pairs": [["(a) खोदा पहाड़ निकली चुहिया", "1. अधिक परिश्रम के बाद अत्यंत कम फल मिलना"], ["(b) न रहेगा बाँस न बजेगी बाँसुरी", "2. दोहरा लाभ होना"], ["(c) अंधों में काना राजा", "3. मूर्खों के बीच थोड़ा ज्ञान वाला भी श्रेष्ठ माना जाता है"], ["(d) आम के आम गुठलियों के दाम", "4. समस्या के मूल कारण को ही समाप्त कर देना"]], "options": ["a-1, b-4, c-3, d-2", "a-1, b-2, c-4, d-3", "a-2, b-1, c-3, d-4", "a-3, b-4, c-1, d-2"], "ans": 0, "exp": "खोदा पहाड़ (अधिक श्रम कम लाभ), न रहेगा बाँस (मूल कारण नष्ट), अंधों में काना राजा (मूर्खों में अल्पज्ञ श्रेष्ठ), आम के आम (दोहरा लाभ)।"}, {"type": "oneliner", "topic": "हिन्दी व्याकरण (श्रुतिसमभिन्नार्थक)", "q": "'तर्क' और 'तक्र' शब्द-युग्म का सही अर्थ-भेद किस विकल्प में है?", "options": ["तीर — किनारा", "छाछ — बहस", "बहस/युक्ति — छाछ/मट्ठा", "त्याग — ग्रहण"], "ans": 2, "exp": "'तर्क' का अर्थ 'युक्ति/दलील' होता है और 'तक्र' संस्कृत तत्सम शब्द है जिसका अर्थ 'मट्ठा/छाछ' होता है।"}, {"type": "oneliner", "topic": "हिन्दी व्याकरण (वाक्यांश के लिए एक शब्द)", "q": "'जो अपनी हत्या स्वयं कर ले' तथा 'जिसके सिर पर चंद्रमा हो' — इनके लिए क्रमशः एक शब्द क्या होगा?", "options": ["जिघांसु — चंद्रचूड़", "आत्महंता — चंद्रशेखर", "आत्मघाती — शशिधर", "स्वयंभू — चंद्रमौलि"], "ans": 1, "exp": "अपनी हत्या करने वाले को 'आत्महंता' (या आत्मघाती) तथा जिसके सिर पर चंद्रमा हो उसे 'चंद्रशेखर' कहते हैं।"}, {"type": "match", "topic": "हिन्दी गद्य (नाटक)", "q": "सूची-I (नाटक) को सूची-II (नाटककार) से सुमेलित कीजिए:", "left_title": "सूची-I (नाटक)", "right_title": "सूची-II (नाटककार)", "pairs": [["(a) वैदिकी हिंसा हिंसा न भवति", "1. भीष्म साहनी"], ["(b) शारदीया", "2. भारतेन्दु हरिश्चंद्र"], ["(c) कबिरा खड़ा बजार में", "3. शंकर शेष"], ["(d) एक और द्रोणाचार्य", "4. जगदीशचंद्र माथुर"]], "options": ["a-4, b-2, c-1, d-3", "a-2, b-4, c-1, d-3", "a-4, b-2, c-3, d-1", "a-3, b-2, c-4, d-1"], "ans": 1, "exp": "वैदिकी हिंसा (भारतेन्दु), शारदीया (जगदीशचंद्र माथुर), कबिरा खड़ा बजार में (भीष्म साहनी), एक और द्रोणाचार्य (शंकर शेष)।"}, {"type": "oneliner", "topic": "भाषा विज्ञान (बोलियाँ)", "q": "पूर्वी हिंदी की किस बोली को डॉ. ग्रियर्सन ने 'अर्धमागधी' से विकसित माना है और जिसे 'कोसली' तथा 'बैसवाड़ी' के नाम से भी जाना जाता है?", "options": ["छत्तीसगढ़ी", "अवधी", "भोजपुरी", "बघेली"], "ans": 1, "exp": "'अवधी' बोली को 'कोसली' और 'बैसवाड़ी' (उन्नाव-रायबरेली क्षेत्र के कारण) भी कहा जाता है; इसका विकास अर्धमागधी अपभ्रंश से हुआ है।"}, {"type": "stmt4", "topic": "आधुनिक काल (छायावाद व उत्तर छायावाद)", "q": "आधुनिक हिंदी काव्य की प्रवृत्तियों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:", "stmts": ["1. 'वीणा', 'ग्रंथि', 'पल्लव' और 'गुंजन' सुमित्रानंदन पंत की छायावादी काव्य-कृतियाँ हैं।", "2. 'तोड़ती पत्थर' और 'भिक्षुक' निराला की प्रगतिशील/यथार्थवादी संवेदना की कविताएँ हैं।", "3. 'रश्मिरथी' (1952 ई.) दिनकर का कर्ण के चरित्र पर आधारित प्रसिद्ध खंडकाव्य है।", "4. 'प्रियप्रवास' में राधा को केवल विलासिनी नायिका के रूप में चित्रित किया गया है, लोकसेविका के रूप में नहीं।"], "options": ["केवल 1, 2 और 3 सही हैं", "केवल 2 और 3 सही हैं", "केवल 1 और 4 सही हैं", "1, 2, 3 और 4 सभी सही हैं"], "ans": 0, "exp": "कथन 1, 2 और 3 सही हैं। कथन 4 गलत है क्योंकि 'प्रियप्रवास' में हरिऔधजी ने राधा को आधुनिक 'लोकसेविका' और विश्व-प्रेमिका के रूप में चित्रित किया है।"}, {"type": "oneliner", "topic": "हिन्दी गद्य (कहानी)", "q": "प्रेमचंद की अंतिम कहानी कौन-सी मानी जाती है, जो 1936 ई. में 'चाँद' पत्रिका में प्रकाशित हुई और जिसमें घीसू तथा माधव के माध्यम से चरम मानवीय संवेदनहीनता का यथार्थ चित्रण है?", "options": ["पूस की रात", "कफन", "सद्गति", "ईदगाह"], "ans": 1, "exp": "'कफन' (1936 ई.) प्रेमचंद की अंतिम और सर्वाधिक चर्चित यथार्थवादी कहानी मानी जाती है।"}, {"type": "stmt4", "topic": "संस्कृत साहित्य", "q": "संस्कृत साहित्य की प्रमुख कृतियों से संबंधित निम्नलिखित कथनों पर विचार कीजिए:", "stmts": ["1. कालिदास के 'अभिज्ञानशाकुंतलम्' का अंग्रेजी अनुवाद सर्वप्रथम सर विलियम जोन्स ने 1789 ई. में किया था।", "2. 'मुद्राराक्षस' विशाखदत्त द्वारा रचित एक नायिका-विहीन राजनीति-प्रधान नाटक है।", "3. 'हर्षचरितम्' और 'कादंबरी' महाकवि बाणभट्ट की अमर गद्य रचनाएँ हैं।", "4. 'वेणीसंहारम्' नाटक के रचयिता महाकवि भारवि हैं।"], "options": ["केवल 1, 2 और 3 सही हैं", "केवल 2 और 3 सही हैं", "केवल 1 और 4 सही हैं", "1, 2, 3 और 4 सभी सही हैं"], "ans": 0, "exp": "कथन 1, 2 और 3 सही हैं। कथन 4 गलत है क्योंकि 'वेणीसंहारम्' (6 अंक) के रचयिता 'भट्टनारायण' हैं, भारवि नहीं।"}, {"type": "stmt4", "topic": "हिन्दी गद्य", "q": "हिंदी गद्य के विकास से संबंधित निम्नलिखित कथनों पर विचार कीजिए:", "stmts": ["1. इंशा अल्ला खाँ कृत 'रानी केतकी की कहानी' (उदयभान चरित) की भाषा को रामचंद्र शुक्ल ने 'चटकीली, मटकीली और मुहावरेदार' कहा है।", "2. राजा लक्ष्मण सिंह ने आगरा से 'प्रजाहितैषी' पत्र निकाला और संस्कृतनिष्ठ हिंदी का समर्थन किया।", "3. 'चंद्रगुप्त' नाटक में अलका, कार्नेलिया और सुवासिनी प्रमुख नारी पात्र हैं।", "4. 'गोदान' में 'मेहता और मालती' का प्रसंग शहर की बुद्धिजीवी कथा से जुड़ा है।"], "options": ["केवल 1 और 3 सही हैं", "केवल 1, 2 और 3 सही हैं", "केवल 2 और 4 सही हैं", "1, 2, 3 और 4 सभी सही हैं"], "ans": 3, "exp": "यहाँ दिए गए चारों कथन (1, 2, 3 और 4) पूर्णतः सत्य हैं।"}, {"type": "oneliner", "topic": "संस्कृत व्याकरण (सन्धि)", "q": "'नायकः' (नै + अकः) और 'पवित्रम्' (पो + इत्रम्) में अयादि संधि के अंतर्गत 'ऐ' तथा 'ओ' के स्थान पर क्रमशः क्या आदेश होता है?", "options": ["अय् तथा आव्", "ए तथा ओ", "आव् तथा अय्", "आय् तथा अव्"], "ans": 3, "exp": "'एचोऽयवायावः' सूत्र से ए -> अय्, ऐ -> आय्, ओ -> अव्, औ -> आव् आदेश होता है। अतः नै + अकः = नायकः (आय्) और पो + इत्रम् = पवित्रम् (अव्)।"}, {"type": "stmt5", "topic": "भक्तिकाल (सगुण व निर्गुण)", "q": "भक्तिकालीन रचनाओं के विषय में निम्नलिखित 5 कथनों पर विचार कीजिए:", "stmts": ["1. तुलसीदास के 'जानकी मंगल' और 'पार्वती मंगल' दोनों सोहर छंद (या मंगल काव्य परंपरा के सोहर-हरिगीतिका) में रचित खंडकाव्य हैं।", "2. रहीमदास के 'बरवै नायिका भेद' को हिंदी में नायिका-भेद विषयक प्रथम स्वतंत्र रचना माना जाता है।", "3. 'रसखान' ने अपनी रचनाओं 'प्रेमवाटिका' और 'सुजान रसखान' में कृष्ण-भक्ति के सवैये व कवित्त रचे।", "4. मलिक मुहम्मद जायसी की 'पद्मावत' की भाषा ठेठ साहित्यिक अवधी है।", "5. कबीरदास का जन्म काशी में हुआ और मृत्यु भी काशी के मणिकर्णिका घाट पर हुई।"], "options": ["केवल 1, 3 और 5 सही हैं", "केवल 2, 4 और 5 सही हैं", "केवल 1, 2, 3 और 4 सही हैं", "1, 2, 3, 4 और 5 सभी सही हैं"], "ans": 2, "exp": "कथन 1, 2, 3 और 4 सही हैं। कथन 5 गलत है क्योंकि कबीरदास का जन्म काशी में (लहरतारा) माना जाता है, किंतु उनकी मृत्यु 'मगहर' में हुई थी।"}, {"type": "stmt4", "topic": "काव्यशास्त्र", "q": "काव्यशास्त्र के सिद्धांतों से संबंधित निम्नलिखित कथनों पर विचार कीजिए:", "stmts": ["1. शृंगार रस के दो भेद—संयोग और विप्रलंभ (वियोग)—माने गए हैं।", "2. 'अन्योन्याश्रय' नहीं, अपितु 'शृंखलामूलक' अलंकारों में 'कारणमाला' और 'एकावली' आते हैं।", "3. छप्पय छंद के छह चरण होते हैं—प्रथम चार चरण रोला के और अंतिम दो चरण उल्लाला के।", "4. आचार्य भामह ने 'शब्दार्थौ सहितौ काव्यम्' कहकर काव्य की परिभाषा दी है।"], "options": ["केवल 1 और 4 सही हैं", "केवल 1, 3 और 4 सही हैं", "1, 2, 3 और 4 सभी सही हैं", "केवल 2 और 3 सही हैं"], "ans": 2, "exp": "यहाँ दिए गए चारों कथन (1, 2, 3 और 4) काव्यशास्त्र के अनुसार पूर्णतः सत्य हैं।"}, {"type": "oneliner", "topic": "आदिकाल", "q": "आदिकालीन गद्य-पद्य मिश्रित चंपू काव्य 'राउलवेल' के रचयिता रोडा कवि ने इसमें किस नायिका के नख-शिख सौंदर्य का वर्णन छह-सात बोलियों (राजस्थानी प्रधान) में किया है?", "options": ["दमयंती", "मृगावती", "पद्मावती", "राउल (राजकुमारी/नायिका)"], "ans": 3, "exp": "'राउलवेल' (10वीं-11वीं शती, धार के शिलालेख पर अंकित) में 'राउल' नामक नायिका के नख-शिख वर्णन के बहाने सात बोलियों के शब्द मिलते हैं, जिनमें राजस्थानी प्रमुख है।"}, {"type": "match", "topic": "हिन्दी व्याकरण (समास)", "q": "सूची-I (समस्त पद) को सूची-II (समास भेद) से सुमेलित कीजिए:", "left_title": "सूची-I (समस्त पद)", "right_title": "सूची-II (समास)", "pairs": [["(a) मृगलोचन", "1. अव्ययीभाव समास"], ["(b) सप्तसिंधु", "2. कर्मधारय समास"], ["(c) देशभक्ति", "3. संप्रदान तत्पुरुष"], ["(d) रातोंरात", "4. द्विगु समास"]], "options": ["a-2, b-4, c-3, d-1", "a-4, b-2, c-1, d-3", "a-1, b-2, c-4, d-3", "a-2, b-3, c-1, d-4"], "ans": 0, "exp": "मृगलोचन (कर्मधारय), सप्तसिंधु (द्विगु), देशभक्ति (देश के लिए भक्ति - संप्रदान तत्पुरुष), रातोंरात (अव्ययीभाव)।"}, {"type": "stmt5", "topic": "हिन्दी गद्य (निबंध व नाटक)", "q": "हिंदी निबंध और नाटक से संबंधित निम्नलिखित 5 कथनों पर विचार कीजिए:", "stmts": ["1. हजारीप्रसाद द्विवेदी के निबंधों में इतिहास, संस्कृति और मानवतावाद का गहरा समन्वय मिलता है।", "2. हरिशंकर परसाई का 'सदाचार का ताबीज' व्यंग्य-संग्रह भ्रष्टाचार पर करारा प्रहार करता है।", "3. लक्ष्मीनारायण मिश्र ने हिंदी में समस्या-नाटकों (जैसे संन्यासी, राक्षस का मंदिर) की परंपरा का प्रवर्तन किया।", "4. मोहन राकेश का 'आधे-अधूरे' (1969 ई.) मध्यवर्गीय परिवार के विघटन की त्रासदी को दर्शाता है।", "5. 'अंधेर नगरी' की रचना बालकृष्ण भट्ट ने की थी।"], "options": ["केवल 1 और 4 सही हैं", "केवल 1, 2, 3 और 4 सही हैं", "केवल 2, 4 और 5 सही हैं", "केवल 1, 3 और 5 सही हैं"], "ans": 1, "exp": "कथन 1, 2, 3 और 4 सही हैं। कथन 5 गलत है क्योंकि 'अंधेर नगरी' (1881 ई.) भारतेन्दु हरिश्चंद्र का प्रसिद्ध प्रहसन है।"}, {"type": "stmt5", "topic": "रीतिकाल", "q": "रीतिकालीन काव्य-परंपरा से संबंधित निम्नलिखित 5 कथनों पर विचार कीजिए:", "stmts": ["1. केशवदास की 'विज्ञानगीता' एक आध्यात्मिक रूपक-ग्रंथ है, जो संस्कृत के 'प्रबोधचंद्रोदय' के आधार पर लिखा गया।", "2. 'जगद्विनोद' पद्माकर का प्रसिद्ध नवरस-निरूपक ग्रंथ है।", "3. 'बिहारी सतसई' पर मुंशी देवीप्रसाद ने 'गुलदस्ता बिहारी' या आनंदीलाल शर्मा ने 'फिरंगी सतसई' नाम से फारसी में टीका लिखी।", "4. 'ठाकुर ठसक' और 'ठाकुर शतक' रीतिमुक्त कवि ठाकुर के काव्य-संकलन हैं।", "5. 'काव्यनिर्णय' के रचयिता चिंतामणि त्रिपाठी हैं।"], "options": ["केवल 1, 2, 3 और 4 सही हैं", "केवल 1 और 2 सही हैं", "केवल 2, 4 और 5 सही हैं", "केवल 1, 3 और 5 सही हैं"], "ans": 0, "exp": "कथन 1, 2, 3 और 4 सही हैं। कथन 5 गलत है क्योंकि 'काव्यनिर्णय' के रचयिता 'भिखारीदास' हैं, चिंतामणि नहीं।"}, {"type": "match", "topic": "रीतिकाल", "q": "सूची-I (रीतिकालीन ग्रंथ) को सूची-II (विषय-वस्तु) से सुमेलित कीजिए:", "left_title": "सूची-I (ग्रंथ)", "right_title": "सूची-II (विवेच्य विषय)", "pairs": [["(a) शिवराज भूषण", "1. रस एवं नायिका भेद"], ["(b) छंदोविचार / छंदमाला", "2. सर्वांग निरूपण"], ["(c) रसविलास (देव)", "3. अलंकार निरूपण (105 अलंकार)"], ["(d) काव्यरसायन (देव)", "4. छंद निरूपण (केशवदास)"]], "options": ["a-3, b-2, c-1, d-4", "a-3, b-4, c-1, d-2", "a-2, b-3, c-4, d-1", "a-1, b-2, c-3, d-4"], "ans": 1, "exp": "शिवराज भूषण (अलंकार), छंदमाला (छंद - केशवदास), रसविलास (रस/नायिका भेद), काव्यरसायन (शब्दशक्ति, रस, अलंकार आदि सर्वांग निरूपण)।"}, {"type": "stmt5", "topic": "आधुनिक काल (द्विवेदी व छायावाद)", "q": "द्विवेदी युग और छायावाद के संबंध में निम्नलिखित 5 कथनों का परीक्षण कीजिए:", "stmts": ["1. 'रंग में भंग' (1909 ई.) मैथिलीशरण गुप्त की प्रथम प्रकाशित काव्य-पुस्तक थी।", "2. 'साकेत' (1931 ई.) में कुल 12 सर्ग हैं।", "3. 'तुलसीदास' (1938 ई.) निराला का एक प्रसिद्ध खंडकाव्य है।", "4. 'पल्लव' में पंत ने 'परिवर्तन' नामक प्रसिद्ध लंबी कविता संकलित की।", "5. 'सांध्यगीत' (1936 ई.) जयशंकर प्रसाद का अंतिम काव्य-संग्रह है।"], "options": ["1, 2, 3, 4 और 5 सभी सही हैं", "केवल 2, 4 और 5 सही हैं", "केवल 1, 2, 3 और 4 सही हैं", "केवल 1, 3 और 5 सही हैं"], "ans": 2, "exp": "कथन 1, 2, 3 और 4 सही हैं। कथन 5 गलत है क्योंकि 'सांध्यगीत' (1936 ई.) महादेवी वर्मा का काव्य-संग्रह है।"}, {"type": "match", "topic": "काव्यशास्त्र (छंद व गुण)", "q": "सूची-I (छंद / गुण) को सूची-II (विशेषता) से सुमेलित कीजिए:", "left_title": "सूची-I (छंद / गुण)", "right_title": "सूची-II (विशेषता)", "pairs": [["(a) उल्लाला", "1. 15, 13 मात्राओं का अर्धसम मात्रिक छंद"], ["(b) आल्हा (वीर)", "2. स्वच्छ एवं सहज अर्थ-बोधकता"], ["(c) द्रुतविलंबित", "3. 12 वर्ण (न, भ, भ, र)"], ["(d) प्रसाद गुण", "4. 31 मात्राएँ (16, 15 पर यति)"]], "options": ["a-4, b-2, c-3, d-1", "a-4, b-2, c-1, d-3", "a-2, b-4, c-1, d-3", "a-1, b-4, c-3, d-2"], "ans": 3, "exp": "उल्लाला (15-13), आल्हा/वीर (31 मात्रा), द्रुतविलंबित (12 वर्ण: न, भ, भ, र), प्रसाद गुण (सहज अर्थ-बोध)।"}, {"type": "match", "topic": "लघु विधाएँ (आत्मकथा व व्यंग्य)", "q": "सूची-I (आत्मकथा / व्यंग्य) को सूची-II (रचनाकार) से सुमेलित कीजिए:", "left_title": "सूची-I (कृति)", "right_title": "सूची-II (रचनाकार)", "pairs": [["(a) तिरस्कृत", "1. हरिशंकर परसाई"], ["(b) दोहरा अभिशाप", "2. कौशल्या बैसंत्री"], ["(c) भूत के पाँव पीछे", "3. शरद जोशी"], ["(d) परिक्रमा", "4. सूरजपाल चौहान"]], "options": ["a-4, b-2, c-1, d-3", "a-3, b-4, c-1, d-2", "a-4, b-1, c-3, d-2", "a-4, b-1, c-2, d-3"], "ans": 0, "exp": "तिरस्कृत (सूरजपाल चौहान), दोहरा अभिशाप (कौशल्या बैसंत्री), भूत के पाँव पीछे (परसाई), परिक्रमा (शरद जोशी)।"}, {"type": "stmt5", "topic": "हिन्दी व्याकरण", "q": "हिंदी व्याकरण से संबंधित निम्नलिखित 5 कथनों पर विचार कीजिए:", "stmts": ["1. 'उल्लास' (उत् + लास) में व्यंजन संधि है।", "2. 'रसोईघर' (रसोई के लिए घर) में संप्रदान तत्पुरुष समास है।", "3. 'अल्पज्ञ' का सटीक विलोम 'सर्वज्ञ' होता है।", "4. 'कलेजा ठंडा होना' मुहावरे का अर्थ 'संतोष होना / मन को शांति मिलना' होता है।", "5. 'लड़का ने पत्र लिखा' व्याकरण की दृष्टि से पूर्णतः शुद्ध वाक्य है।"], "options": ["केवल 2, 4 और 5 सही हैं", "केवल 1, 3 और 5 सही हैं", "केवल 1 और 2 सही हैं", "केवल 1, 2, 3 और 4 सही हैं"], "ans": 3, "exp": "कथन 1, 2, 3 और 4 सही हैं। कथन 5 गलत है क्योंकि 'ने' परसर्ग आने पर 'लड़का' का तिर्यक् रूप 'लड़के ने पत्र लिखा' शुद्ध होता है।"}, {"type": "oneliner", "topic": "भाषा विज्ञान (ध्वनियाँ)", "q": "प्रयत्न के आधार पर 'च्, छ्, ज्, झ्' ध्वनियों को हिंदी ध्वनि-विज्ञान में किस वर्ग के अंतर्गत रखा जाता है?", "options": ["स्पर्श-संघर्षी व्यंजन", "अंतःस्थ व्यंजन", "शुद्ध संघर्षी व्यंजन", "नासिक्य व्यंजन"], "ans": 0, "exp": "च-वर्ग के प्रथम चार व्यंजन (च्, छ्, ज्, झ्) के उच्चारण में जीभ तालु से स्पर्श करने के बाद घर्षण के साथ हटती है, अतः इन्हें 'स्पर्श-संघर्षी' कहा जाता है।"}, {"type": "match", "topic": "आधुनिक काल (प्रयोगवाद व नयी कविता)", "q": "सूची-I (काव्य कृति) को सूची-II (रचनाकार) से सुमेलित कीजिए:", "left_title": "सूची-I (कृति)", "right_title": "सूची-II (रचनाकार)", "pairs": [["(a) धूप के धान", "1. रघुवीर सहाय"], ["(b) सात गीत वर्ष", "2. धर्मवीर भारती"], ["(c) भूरी-भूरी खाक धूल", "3. गिरिजाकुमार माथुर"], ["(d) लोग भूल गए हैं", "4. गजानन माधव मुक्तिबोध"]], "options": ["a-1, b-3, c-2, d-4", "a-2, b-4, c-3, d-1", "a-3, b-2, c-4, d-1", "a-1, b-4, c-3, d-2"], "ans": 2, "exp": "धूप के धान (गिरिजाकुमार माथुर), सात गीत वर्ष (धर्मवीर भारती), भूरी-भूरी खाक धूल (मुक्तिबोध), लोग भूल गए हैं (रघुवीर सहाय)।"}, {"type": "match", "topic": "भक्तिकाल (सन्त काव्य पंक्तियाँ)", "q": "सूची-I (संत काव्य-पंक्ति) को सूची-II (रचनाकार) से सुमेलित कीजिए:", "left_title": "सूची-I (पंक्ति)", "right_title": "सूची-II (संत कवि)", "pairs": [["(a) जाके कुटुंब सब ढोर ढोवंत", "1. रैदास"], ["(b) अपना मस्तक काटि के, वीर हुआ कबीर", "2. दादूदयाल"], ["(c) बोलिए तौ तब जब बोलिबे की सुधि होय", "3. सूरदास (भक्ति पद)"], ["(d) मो सम कौन कुटिल खल कामी", "4. सुंदरदास"]], "options": ["a-4, b-3, c-1, d-2", "a-1, b-4, c-2, d-3", "a-1, b-2, c-4, d-3", "a-1, b-4, c-3, d-2"], "ans": 2, "exp": "जाके कुटुंब (रैदास), अपना मस्तक काटि के (दादूदयाल), बोलिए तौ तब (सुंदरदास), मो सम कौन कुटिल (सूरदास)।"}, {"type": "oneliner", "topic": "काव्यशास्त्र (छंद)", "q": "'वियोगिनी' या 'दोधक' के बजाय किस सम मात्रिक छंद को 'सुमेरु' भी कहा जाता है जिसके प्रत्येक चरण में 19 या 26 मात्राएँ होती हैं? (सटीक: 'गीतिका' छंद के प्रत्येक चरण में कितनी मात्राएँ और यति कहाँ होती है?)", "options": ["24 मात्राएँ (11, 13 पर यति)", "31 मात्राएँ (16, 15 पर यति)", "26 मात्राएँ (14, 12 पर यति, अंत में लघु-गुरु)", "28 मात्राएँ (16, 12 पर यति)"], "ans": 2, "exp": "'गीतिका' एक सम मात्रिक छंद है जिसके प्रत्येक चरण में 26 मात्राएँ होती हैं, 14 और 12 मात्राओं पर यति तथा अंत में लघु-गुरु (IS) होता है।"}];
+  const TOTAL_TIME = 90 * 60; // 90 minutes in seconds
+  const KEYS = ['A', 'B', 'C', 'D'];
+  const TYPE_LABELS = {
+    oneliner: 'वन-लाइनर',
+    stmt4: '4 कथन आधारित',
+    stmt5: '5 कथन आधारित',
+    match: 'सुमेलित कीजिए'
+  };
+
+  let state = {
+    name: '',
+    curIdx: 0,
+    answers: new Array(QUESTIONS.length).fill(null),
+    visited: new Array(QUESTIONS.length).fill(false),
+    marked: new Array(QUESTIONS.length).fill(false),
+    timeLeft: TOTAL_TIME,
+    timerId: null,
+    submitted: false
+  };
+
+  const el = (id) => document.getElementById(id);
+
+  function calcPercentile(score) {
+    if (score <= 0) return 0;
+    if (score >= 270) return 100;
+    if (score <= 177) {
+      return (score / 177) * 50;
+    }
+    return 50 + ((score - 177) / (270 - 177)) * 50;
+  }
+
+  function formatTime(sec) {
+    const m = Math.floor(sec / 60);
+    const s = sec % 60;
+    return String(m).padStart(2, '0') + ':' + String(s).padStart(2, '0');
+  }
+
+  function renderQuestionBody(q) {
+    let html = '<div class="ja-q-text">' + q.q + '</div>';
+    if (q.type === 'stmt4' || q.type === 'stmt5') {
+      html += '<div class="ja-stmts-box">';
+      q.stmts.forEach(function(st) {
+        html += '<div class="ja-stmt-item">' + st + '</div>';
+      });
+      html += '</div>';
+    } else if (q.type === 'match') {
+      html += '<table class="ja-match-table"><thead><tr><th>' + q.left_title + '</th><th>' + q.right_title + '</th></tr></thead><tbody>';
+      q.pairs.forEach(function(pair) {
+        html += '<tr><td>' + pair[0] + '</td><td>' + pair[1] + '</td></tr>';
+      });
+      html += '</tbody></table>';
+    }
+    return html;
+  }
+
+  function renderCurrentQuestion() {
+    const idx = state.curIdx;
+    state.visited[idx] = true;
+    const q = QUESTIONS[idx];
+
+    el('jaQNumber').textContent = 'प्रश्न ' + (idx + 1) + ' / ' + QUESTIONS.length;
+    el('jaQTopic').textContent = q.topic;
+    el('jaQTypeBadge').textContent = TYPE_LABELS[q.type] || q.type;
+    el('jaQContent').innerHTML = renderQuestionBody(q);
+
+    const optWrap = el('jaQOptions');
+    optWrap.innerHTML = '';
+    q.options.forEach(function(optText, oIdx) {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'ja-opt' + (state.answers[idx] === oIdx ? ' ja-selected' : '');
+      btn.innerHTML = '<span class="ja-opt-key">' + KEYS[oIdx] + '</span><span>' + optText + '</span>';
+      btn.addEventListener('click', function() {
+        state.answers[idx] = oIdx;
+        renderCurrentQuestion();
+        renderPalette();
+      });
+      optWrap.appendChild(btn);
+    });
+
+    el('jaPrevBtn').disabled = (idx === 0);
+    renderPalette();
+  }
+
+  function renderPalette() {
+    const grid = el('jaPaletteGrid');
+    grid.innerHTML = '';
+    let cntAns = 0, cntNotAns = 0, cntMark = 0, cntNotVis = 0;
+
+    for (let i = 0; i < QUESTIONS.length; i++) {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.textContent = (i + 1);
+      let cls = 'ja-p-btn ';
+      const isAns = state.answers[i] !== null;
+      const isMark = state.marked[i];
+      const isVis = state.visited[i];
+
+      if (isAns && isMark) {
+        cls += 'ja-st-ansmarked';
+        cntAns++;
+        cntMark++;
+      } else if (isAns) {
+        cls += 'ja-st-answered';
+        cntAns++;
+      } else if (isMark) {
+        cls += 'ja-st-marked';
+        cntMark++;
+      } else if (isVis) {
+        cls += 'ja-st-notanswered';
+        cntNotAns++;
+      } else {
+        cls += 'ja-st-notvisited';
+        cntNotVis++;
+      }
+      if (i === state.curIdx) cls += ' ja-cur';
+      btn.className = cls;
+      btn.addEventListener('click', (function(targetIdx) {
+        return function() {
+          state.curIdx = targetIdx;
+          renderCurrentQuestion();
+        };
+      })(i));
+      grid.appendChild(btn);
+    }
+
+    el('jaCntAns').textContent = cntAns;
+    el('jaCntNotAns').textContent = cntNotAns;
+    el('jaCntMark').textContent = cntMark;
+    el('jaCntNotVis').textContent = cntNotVis;
+  }
+
+  function startTimer() {
+    if (state.timerId) clearInterval(state.timerId);
+    const timerEl = el('jaTimerDisplay');
+    timerEl.textContent = formatTime(state.timeLeft);
+    timerEl.classList.remove('ja-danger');
+
+    state.timerId = setInterval(function() {
+      state.timeLeft--;
+      timerEl.textContent = formatTime(Math.max(0, state.timeLeft));
+      if (state.timeLeft <= 300) {
+        timerEl.classList.add('ja-danger');
+      }
+      if (state.timeLeft <= 0) {
+        clearInterval(state.timerId);
+        submitTest();
+      }
+    }, 1000);
+  }
+
+  function submitTest() {
+    if (state.submitted) return;
+    state.submitted = true;
+    if (state.timerId) clearInterval(state.timerId);
+    el('jaSubmitModal').style.display = 'none';
+
+    let correct = 0, wrong = 0, skip = 0;
+    QUESTIONS.forEach(function(q, i) {
+      const ans = state.answers[i];
+      if (ans === null) skip++;
+      else if (ans === q.ans) correct++;
+      else wrong++;
+    });
+
+    const score = (correct * 3) - (wrong * 1);
+    const attempted = correct + wrong;
+    const accuracy = attempted > 0 ? ((correct / attempted) * 100).toFixed(2) : '0.00';
+    const percentile = calcPercentile(score).toFixed(2);
+
+    el('jaResName').textContent = state.name;
+    el('jaResDate').textContent = new Date().toLocaleDateString('hi-IN', { year: 'numeric', month: 'long', day: 'numeric' });
+    el('jaResScore').textContent = score;
+    el('jaResPercentile').textContent = percentile;
+    if (el('jaPercText')) el('jaPercText').textContent = percentile;
+    if (el('jaPercBar')) el('jaPercBar').style.width = percentile + '%';
+    el('jaResCorrect').textContent = correct;
+    el('jaResWrong').textContent = wrong;
+    el('jaResSkip').textContent = skip;
+    el('jaResAcc').textContent = accuracy + '%';
+
+    el('jaTestScreen').classList.add('ja-hidden');
+    el('jaResultScreen').classList.remove('ja-hidden');
+    renderReview('all');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  function renderReview(filter) {
+    const list = el('jaReviewList');
+    list.innerHTML = '';
+    QUESTIONS.forEach(function(q, i) {
+      const userAns = state.answers[i];
+      const status = userAns === null ? 'skip' : (userAns === q.ans ? 'correct' : 'wrong');
+      if (filter !== 'all' && filter !== status) return;
+
+      const card = document.createElement('div');
+      card.className = 'ja-review-item ja-rev-' + status;
+
+      let statusText = status === 'correct' ? 'सही (+3)' : (status === 'wrong' ? 'गलत (-1)' : 'अनुत्तरित (0)');
+      let statusColor = status === 'correct' ? '#16a34a' : (status === 'wrong' ? '#dc2626' : '#64748b');
+
+      let html = '<div style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px; margin-bottom:8px;">' +
+        '<strong>प्रश्न ' + (i + 1) + ' (' + TYPE_LABELS[q.type] + ' | ' + q.topic + ')</strong>' +
+        '<strong style="color:' + statusColor + ';">' + statusText + '</strong>' +
+        '</div>';
+      html += renderQuestionBody(q);
+      html += '<div style="margin-top:8px; font-size:0.93rem;">';
+      html += '<div><strong>आपका उत्तर:</strong> ' + (userAns === null ? '<em>कोई विकल्प नहीं चुना</em>' : ('(' + KEYS[userAns] + ') ' + q.options[userAns])) + '</div>';
+      html += '<div style="color:#15803d;"><strong>सही उत्तर:</strong> (' + KEYS[q.ans] + ') ' + q.options[q.ans] + '</div>';
+      html += '</div>';
+      html += '<div class="ja-exp-box"><strong>व्याख्या:</strong> ' + q.exp + '</div>';
+
+      card.innerHTML = html;
+      list.appendChild(card);
+    });
+  }
+
+  // Event Listeners
+  el('jaStartBtn').addEventListener('click', function() {
+    const nameVal = el('jaCandidateName').value.trim();
+    if (!nameVal) {
+      el('jaNameError').style.display = 'block';
+      el('jaCandidateName').focus();
+      return;
+    }
+    el('jaNameError').style.display = 'none';
+    state.name = nameVal;
+    el('jaDisplayName').textContent = nameVal;
+    el('jaStartScreen').classList.add('ja-hidden');
+    el('jaTestScreen').classList.remove('ja-hidden');
+    renderCurrentQuestion();
+    startTimer();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  el('jaPrevBtn').addEventListener('click', function() {
+    if (state.curIdx > 0) {
+      state.curIdx--;
+      renderCurrentQuestion();
+    }
+  });
+
+  el('jaClearBtn').addEventListener('click', function() {
+    state.answers[state.curIdx] = null;
+    state.marked[state.curIdx] = false;
+    renderCurrentQuestion();
+  });
+
+  el('jaSaveNextBtn').addEventListener('click', function() {
+    state.marked[state.curIdx] = false;
+    if (state.curIdx < QUESTIONS.length - 1) {
+      state.curIdx++;
+    }
+    renderCurrentQuestion();
+  });
+
+  el('jaMarkNextBtn').addEventListener('click', function() {
+    state.marked[state.curIdx] = true;
+    if (state.curIdx < QUESTIONS.length - 1) {
+      state.curIdx++;
+    }
+    renderCurrentQuestion();
+  });
+
+  el('jaOpenSubmitModalBtn').addEventListener('click', function() {
+    let ansCount = state.answers.filter((a) => a !== null).length;
+    el('jaModalSummary').textContent = 'आपने 90 में से ' + ansCount + ' प्रश्नों के उत्तर दिए हैं और ' + (90 - ansCount) + ' प्रश्न अनुत्तरित हैं।';
+    el('jaSubmitModal').style.display = 'flex';
+  });
+
+  el('jaCancelSubmitBtn').addEventListener('click', function() {
+    el('jaSubmitModal').style.display = 'none';
+  });
+
+  el('jaConfirmSubmitBtn').addEventListener('click', submitTest);
+
+  document.querySelectorAll('.ja-filter-btn').forEach(function(btn) {
+    btn.addEventListener('click', function() {
+      document.querySelectorAll('.ja-filter-btn').forEach(function(b) {
+        b.className = 'ja-btn ja-btn-outline ja-filter-btn';
+      });
+      btn.className = 'ja-btn ja-btn-primary ja-filter-btn';
+      renderReview(btn.getAttribute('data-filter'));
+    });
+  });
+
+  el('jaPrintBtn').addEventListener('click', function() {
+    window.print();
+  });
+
+  el('jaRetakeBtn').addEventListener('click', function() {
+    state.curIdx = 0;
+    state.answers = new Array(QUESTIONS.length).fill(null);
+    state.visited = new Array(QUESTIONS.length).fill(false);
+    state.marked = new Array(QUESTIONS.length).fill(false);
+    state.timeLeft = TOTAL_TIME;
+    state.submitted = false;
+    el('jaResultScreen').classList.add('ja-hidden');
+    el('jaTestScreen').classList.remove('ja-hidden');
+    renderCurrentQuestion();
+    startTimer();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
