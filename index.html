@@ -674,14 +674,6 @@
           <strong style="color:#1e3a8a;">Expected Percentile पैमाना (0 अंक → 0.00% | 177 अंक → 50.00% | 270 अंक → 100.00%)</strong>
           <strong style="color:#0f172a; font-size:1.05rem;">आपका स्थान: <span id="jaPercText">0.00</span> Percentile</strong>
         </div>
-        <div class="ja-perc-bar-bg">
-          <div id="jaPercBar" class="ja-perc-bar-fill" style="width:0%;"></div>
-        </div>
-        <div style="display:flex; justify-content:space-between; font-size:0.8rem; color:#475569;">
-          <span>0 अंक (0.00%)</span>
-          <span>177 अंक (50.00%)</span>
-          <span>270 अंक (100.00%)</span>
-        </div>
       </div>
 
       <div class="ja-no-print" style="display:flex; flex-wrap:wrap; gap:10px; justify-content:space-between; align-items:center;">
@@ -895,7 +887,6 @@
     el('jaResScore').textContent = score;
     el('jaResPercentile').textContent = percentile;
     if (el('jaPercText')) el('jaPercText').textContent = percentile;
-    if (el('jaPercBar')) el('jaPercBar').style.width = percentile + '%';
     el('jaResCorrect').textContent = correct;
     el('jaResWrong').textContent = wrong;
     el('jaResSkip').textContent = skip;
