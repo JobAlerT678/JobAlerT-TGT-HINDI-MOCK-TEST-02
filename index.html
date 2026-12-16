@@ -651,6 +651,12 @@
 
     <div class="ja-card">
       <div class="ja-score-hero">
+        <div id="jaPortalSyncBox" class="ja-no-print" style="margin-top: 14px; padding: 12px 16px; border-radius: 10px; background: #f1f5f9; border: 1px solid #cbd5e1; font-size: 0.92rem; color: #1e293b;">
+  <span id="jaPortalSyncText">परिणाम सहेजा जा रहा है...</span>
+  <a id="jaPortalSyncLoginLink" href="https://jobalert678.blogspot.com/p/login-page_01723805419.html" style="display: none; margin-left: 10px; color: #1d4ed8; font-weight: 700; text-decoration: underline;">
+    Login / Sign Up Karein
+  </a>
+        </div>
         <div class="ja-stat-card ja-highlight">
           <div class="ja-stat-lbl">कुल प्राप्तांक (Score)</div>
           <div class="ja-stat-val"><span id="jaResScore">0</span> / 270</div>
@@ -888,6 +894,38 @@
     el('jaResWrong').textContent = wrong;
     el('jaResSkip').textContent = skip;
     el('jaResAcc').textContent = accuracy + '%';
+        const syncTextEl = el('jaPortalSyncText');
+    const syncLoginEl = el('jaPortalSyncLoginLink');
+
+    if (typeof window.saveMockResultToPortal === 'function') {
+      window.saveMockResultToPortal('TGT_HINDI_2', score, 270, percentile)
+        .then(function(res) {
+          if (res && res.saved) {
+            if (syncTextEl) {
+              syncTextEl.style.color = '#15803d';
+              syncTextEl.textContent = 'आपका परिणाम आपके Student Account में सेव हो गया है। Test Series पेज पर Score व Percentile अपडेट हो गया है।';
+            }
+            if (syncLoginEl) syncLoginEl.style.display = 'none';
+          } else {
+            if (syncTextEl) {
+              syncTextEl.style.color = '#b91c1c';
+              syncTextEl.textContent = 'आप लॉग-इन नहीं हैं, इसलिए यह परिणाम डैशबोर्ड पर सेव नहीं हुआ।';
+            }
+            if (syncLoginEl) syncLoginEl.style.display = 'inline';
+          }
+        })
+        .catch(function() {
+          if (syncTextEl) {
+            syncTextEl.style.color = '#b91c1c';
+            syncTextEl.textContent = 'परिणाम सेव करते समय त्रुटि आई।';
+          }
+        });
+    } else if (syncTextEl) {
+      syncTextEl.style.color = '#b91c1c';
+      syncTextEl.textContent = 'Portal sync module लोड नहीं हुआ।';
+      if (syncLoginEl) syncLoginEl.style.display = 'inline';
+    }
+    
     
     if (el('jaPercText')) el('jaPercText').textContent = percentile;
 if (el('jaPercBar')) el('jaPercBar').style.width = percentile + '%';
@@ -1016,5 +1054,51 @@ if (el('jaPercBar')) el('jaPercBar').style.width = percentile + '%';
   });
 })();
 </script>
+  <script type="module">
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-app.js";
+  import { getAuth, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-auth.js";
+  import { getFirestore, doc, setDoc, serverTimestamp } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-firestore.js";
+
+  const firebaseConfig = {
+    apiKey: "AIzaSyC1o7kiSLjxs3u8y4X2mB3EkrIxfaepC8I",
+    authDomain: "jobalert-630e0.firebaseapp.com",
+    projectId: "jobalert-630e0",
+    storageBucket: "jobalert-630e0.firebasestorage.app",
+    messagingSenderId: "1047398779477",
+    appId: "1:1047398779477:web:17f719c90b1d88a3e4e2dc",
+    measurementId: "G-ZB0DSLD992"
+  };
+
+  const app = initializeApp(firebaseConfig);
+  const auth = getAuth(app);
+  const db = getFirestore(app);
+
+  let currentAuthUser = null;
+  onAuthStateChanged(auth, (user) => {
+    currentAuthUser = user;
+  });
+
+  window.saveMockResultToPortal = async function(testId, score, totalMarks, percentile) {
+    const user = auth.currentUser || currentAuthUser;
+    if (!user) {
+      return { saved: false, reason: "not-authenticated" };
+    }
+
+    await setDoc(
+      doc(db, "users", user.uid, "attempts", String(testId)),
+      {
+        testId: String(testId),
+        score: Number(score),
+        totalMarks: Number(totalMarks),
+        percentile: Number(percentile),
+        updatedAt: serverTimestamp()
+      },
+      { merge: true }
+    );
+
+    return { saved: true };
+  };
+  </script>
+  
 </body>
 </html>
